@@ -502,5 +502,17 @@
     "hit": 1,
     "leadH": 5.5,
     "scored": "2026-11-25T20:39:44.597Z"
+  },
+  {
+    "title": "Elon Musk # tweets November 26 - November 28, 2026?",
+    "settle": "2026-11-28T17:00:00Z",
+    "predBucket": "90-114",
+    "lo": 90,
+    "hi": 114,
+    "predMid": 92,
+    "actual": 88,
+    "hit": 0,
+    "leadH": 4.1,
+    "scored": "2026-11-28T20:50:55.938Z"
   }
 ]
