@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T09:25:37.117Z",
+  "last_updated": "2026-12-03T11:50:16.660Z",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | CHORUS",
@@ -18,6 +18,20 @@
     {
       "name": "Falcon 9 Block 5 | OneWeb 21",
       "net": "2026-12-06T15:44:00Z",
+      "status": "TBC",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "name": "Falcon 9 Block 5 | NROL-53",
+      "net": "2026-12-10T13:50:00Z",
+      "status": "TBC",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+      "net": "2026-12-13T00:20:00Z",
       "status": "TBC",
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA"
@@ -66,20 +80,6 @@
     },
     {
       "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
-      "net": "2026-12-31T00:00:00Z",
-      "status": "TBD",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
-      "net": "2026-12-31T00:00:00Z",
-      "status": "TBD",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
       "net": "2026-12-31T00:00:00Z",
       "status": "TBD",
       "pad": "Space Launch Complex 4E",
