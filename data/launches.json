@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-04T07:44:25.383Z",
+  "last_updated": "2026-12-04T16:25:27.628Z",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | CHORUS",
       "net": "2026-12-04T12:55:00Z",
-      "status": "Go",
+      "status": "In Flight",
       "pad": "Space Launch Complex 40",
       "location": "Cape Canaveral SFS, FL, USA"
     },
     {
       "name": "Falcon 9 Block 5 | NROL-132",
-      "net": "2026-12-04T20:02:00Z",
+      "net": "2026-12-04T20:17:56Z",
       "status": "Go",
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA"
