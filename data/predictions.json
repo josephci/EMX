@@ -2,12 +2,12 @@
   "Elon Musk # tweets December 5 - December 7, 2026?": {
     "settle": "2026-12-07T17:00:00Z",
     "windowStart": "2026-12-05T17:00:00.000Z",
-    "bucket": "65-89",
-    "lo": 65,
-    "hi": 89,
-    "mid": 80,
-    "leadH": 38.2,
+    "bucket": "90-114",
+    "lo": 90,
+    "hi": 114,
+    "mid": 105,
+    "leadH": 30.1,
     "locked": false,
-    "logged": "2026-12-06T02:45:22.680Z"
+    "logged": "2026-12-06T10:55:20.025Z"
   }
 }
