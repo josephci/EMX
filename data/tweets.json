@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-08T20:52:07.255Z",
-  "total": 7603,
+  "last_updated": "2026-12-09T05:30:37.389Z",
+  "total": 7610,
   "by_date": {
     "2026-05-27": [
       {
@@ -52597,6 +52597,13 @@
     ],
     "2026-12-08": [
       {
+        "id": "cmxfcxji6005nl707x5m1300p",
+        "text": "Neuralink",
+        "created_at": "2026-12-08T23:52:58.000Z",
+        "imported_at": "2026-12-08T23:55:40.159Z",
+        "kind": "original"
+      },
+      {
         "id": "cmxf4jbcj00dyl808ovxrjn56",
         "text": "What I mean by super intelligence and robotics enabling universal epic income is that everyone can live a better life than any billionaire can today!\n\nThat’s our goal with Grok and Optimus: making a future that you love.",
         "created_at": "2026-12-08T19:56:30.000Z",
@@ -53014,6 +53021,50 @@
         "text": "It’s been a long road to get Starship to Florida, but it’s finally game time!!!",
         "created_at": "2026-12-08T00:41:45.000Z",
         "imported_at": "2026-12-08T00:45:46.077Z",
+        "kind": "original"
+      }
+    ],
+    "2026-12-09": [
+      {
+        "id": "cmxfmeb3p00aui908nv28yjcy",
+        "text": "True",
+        "created_at": "2026-12-09T04:18:48.000Z",
+        "imported_at": "2026-12-09T04:20:38.966Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxfm7wk0009qi9088x07p57a",
+        "text": "This is what many democrats won't show you about things Elon says. \n\nThey will just demonize him and try to justify seizing his ownership stakes in his companies for redistribution.",
+        "created_at": "2026-12-09T04:14:21.000Z",
+        "imported_at": "2026-12-09T04:15:40.169Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxfm7uez008oi908o6x659du",
+        "text": "Beautiful",
+        "created_at": "2026-12-09T04:13:11.000Z",
+        "imported_at": "2026-12-09T04:15:37.403Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxfhra5d00jwl207gzjk639e",
+        "text": "A year ago, asking an AI to fix a bug meant spending two hours fixing the three new bugs it created.\n\nThis week a guy watched Gemini 4 Neon delete half his codebase and make it faster.\n\nPeople still quoting 2024 talking points have no idea what these models do now.",
+        "created_at": "2026-12-09T02:09:27.000Z",
+        "imported_at": "2026-12-09T02:10:46.175Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxfhra5d00jxl2070v6a113q",
+        "text": "Here's the full interview of SpaceX CFO Bret Johnsen at the Wells Fargo TMT Summit 2026\n\n0:00 Intro\n1:32 Life as a public company\n3:24 Tesla merger talks end\n5:33 Starship catch, rocketry's holy grail\n8:10 Starship re-fly, five towers\n11:04 Starbase Louisiana, 10,000 launches\n13:31 Grok Bot and Grok Build\n15:39 Orbital data centers\n18:43 Compute: internal vs customers\n20:53 10 GW compute next year\n24:01 Compute demand and pricing\n26:55 Who buys SpaceX compute\n28:09 Starlink V3 and launch cadence\n31:00 Starlink's US wireless network\n34:04 Physical AI and robots",
+        "created_at": "2026-12-09T02:06:15.000Z",
+        "imported_at": "2026-12-09T02:10:46.175Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxfgbp7700aol207uzxw6kjz",
+        "text": "Shaun Maguire says Tesla FSD is now superhuman, and he hasn’t intervened in months.\n\n“Tesla FSD is now superhuman and this is not yet appreciated by people.”\n\n“I do about 60 miles a day with FSD.”\n\n“I haven’t had an intervention in many months.” https://video.twimg.com/amplify_video/2130447036176797697/vid/avc1/1920x1080/t4jUOoNmHZcOJ4T7.mp4?tag=29",
+        "created_at": "2026-12-09T01:30:13.000Z",
+        "imported_at": "2026-12-09T01:30:39.568Z",
         "kind": "original"
       }
     ]
