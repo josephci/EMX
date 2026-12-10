@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T19:26:51.281Z",
+  "last_updated": "2026-12-10T08:27:08.361Z",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | NROL-53",
@@ -30,18 +30,18 @@
       "location": "Vandenberg SFB, CA, USA"
     },
     {
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+      "net": "2026-12-19T08:53:00Z",
+      "status": "Go",
+      "pad": "Space Launch Complex 40",
+      "location": "Cape Canaveral SFS, FL, USA"
+    },
+    {
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
       "net": "2026-12-21T20:30:00Z",
       "status": "Go",
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "net": "2026-12-31T00:00:00Z",
-      "status": "TBD",
-      "pad": "Unknown Pad",
-      "location": "Cape Canaveral SFS, FL, USA"
     },
     {
       "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
