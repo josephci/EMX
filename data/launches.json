@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T17:10:20.975Z",
+  "last_updated": "2026-12-12T08:51:06.814Z",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | NROL-53",
@@ -16,9 +16,9 @@
       "location": "Vandenberg SFB, CA, USA"
     },
     {
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+      "name": "Falcon 9 Block 5 | USSF-491",
       "net": "2026-12-17T02:21:00Z",
-      "status": "TBC",
+      "status": "Go",
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA"
     },
