@@ -1,13 +1,6 @@
 {
-  "last_updated": "2026-12-12T08:51:06.814Z",
+  "last_updated": "2026-12-13T01:03:27.806Z",
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | NROL-53",
-      "net": "2026-12-11T14:00:00Z",
-      "status": "Success",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA"
-    },
     {
       "name": "Falcon 9 Block 5 | USSF-321",
       "net": "2026-12-14T00:11:00Z",
@@ -80,6 +73,13 @@
     },
     {
       "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
+      "net": "2026-12-31T00:00:00Z",
+      "status": "TBD",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
       "net": "2026-12-31T00:00:00Z",
       "status": "TBD",
       "pad": "Space Launch Complex 4E",
