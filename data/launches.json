@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-13T14:20:13.113Z",
+  "last_updated": "2026-12-14T05:09:27.410Z",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | USSF-321",
       "net": "2026-12-14T02:10:58Z",
-      "status": "Go",
+      "status": "Success",
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA"
     },
