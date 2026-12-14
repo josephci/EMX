@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T05:09:27.410Z",
+  "last_updated": "2026-12-14T22:58:28.845Z",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | USSF-321",
@@ -30,6 +30,13 @@
       "location": "Vandenberg SFB, CA, USA"
     },
     {
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "net": "2026-12-20T21:00:00Z",
+      "status": "TBC",
+      "pad": "Orbital Launch Pad 2",
+      "location": "SpaceX Starbase, TX, USA"
+    },
+    {
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
       "net": "2026-12-22T20:16:00Z",
       "status": "Go",
@@ -42,13 +49,6 @@
       "status": "TBD",
       "pad": "Space Launch Complex 40",
       "location": "Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-31T00:00:00Z",
-      "status": "TBD",
-      "pad": "Orbital Launch Pad 2",
-      "location": "SpaceX Starbase, TX, USA"
     },
     {
       "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
