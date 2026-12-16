@@ -5,9 +5,9 @@
     "bucket": "65-89",
     "lo": 65,
     "hi": 89,
-    "mid": 70,
-    "leadH": 24.4,
-    "locked": false,
-    "logged": "2026-12-15T16:38:13.521Z"
+    "mid": 78,
+    "leadH": 9.2,
+    "locked": true,
+    "logged": "2026-12-16T07:47:14.230Z"
   }
 }
