@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-16T07:47:13.709Z",
-  "total": 7921,
+  "last_updated": "2026-12-16T18:25:29.254Z",
+  "total": 7953,
   "by_date": {
     "2026-05-27": [
       {
@@ -55254,6 +55254,232 @@
         "text": "Interesting experience today taking Cybercab in Austin.\n\nIt was 5:30pm and Cybercab was charging me $13 to get to my destination.  I opened the Uber app, and it was charging $42 for the same ride (due to surge pricing).  Cybercab was 1/3 the price of Uber.\n\nOne the way back Uber's price dropped to $16 (for the same ride but reverse).  I ended up taking the same Cybercab back and it charged $9-10.\n\nThe Cybercab is just a great experience. I kicked back and listened to music from my linked Spotify account.  Got off and felt refreshed.\n\nCybercab is such a great product.  Can't wait to see its rollout in 2027.  Lots of people are going to love it.",
         "created_at": "2026-12-15T05:11:51.000Z",
         "imported_at": "2026-12-15T05:15:38.423Z",
+        "kind": "original"
+      }
+    ],
+    "2026-12-16": [
+      {
+        "id": "cmxqgb1k000xvkx07fyyxqxw8",
+        "text": "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks.\n\nIt excels across seven core cyber defense capabilities: vulnerability discovery, exploitation, penetration testing, patching, reverse engineering malware, security operations, and AI red teaming.\n\nTitanium leads ExploitBench PLUS at 63.5% (testing whether AI agents can exploit known bugs in Chrome's JS engine) and tops CWE-bench v2 at patching vulnerabilities with 77.1% pass@1.\n\nAvailable to approved partners through Fairwind Beacon, a new dedicated tier of our Fairwind Program with additional vetting and the strongest security controls.",
+        "created_at": "2026-12-16T18:13:04.000Z",
+        "imported_at": "2026-12-16T18:15:36.853Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqgazge00wskx07jc4f3pu7",
+        "text": "Neuralink",
+        "created_at": "2026-12-16T18:12:39.000Z",
+        "imported_at": "2026-12-16T18:15:34.143Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqfy5af00rfkx07atlkixwj",
+        "text": "The SNL sketch that never happened 😂\nhttps://m.youtube.com/watch?v=Qg0t7QdyRzA&ra=m",
+        "created_at": "2026-12-16T18:01:09.000Z",
+        "imported_at": "2026-12-16T18:05:35.175Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqf8dqf00gmkx07wsoisfzx",
+        "text": "Grok @Bot upgrades",
+        "created_at": "2026-12-16T17:44:37.000Z",
+        "imported_at": "2026-12-16T17:45:33.063Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqf8fh700hpkx07yu9cj5wr",
+        "text": "I don’t get everything right (no one does!) but the work the team has done over the last 6-9 months to improve every aspect of 𝕏 has been amazing to see. You can really see and feel the difference. It’s a whole new app.",
+        "created_at": "2026-12-16T17:42:00.000Z",
+        "imported_at": "2026-12-16T17:45:35.324Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqc768v013al507e0gtqwm3",
+        "text": "About Neuralink",
+        "created_at": "2026-12-16T16:19:05.000Z",
+        "imported_at": "2026-12-16T16:20:37.850Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqc0q0p00yyl507j3386qkj",
+        "text": "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. \n\nAt the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea. I told him he was probably right, as we were barely surviving from one week to another. Made me very sad. \n\nHe didn’t mention then that he had already invested in BYD.",
+        "created_at": "2026-12-16T16:13:20.000Z",
+        "imported_at": "2026-12-16T16:15:36.880Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqbnuav00w3l507s9rb1qxs",
+        "text": "True",
+        "created_at": "2026-12-16T16:03:00.000Z",
+        "imported_at": "2026-12-16T16:05:35.908Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqbhed300r9l50722gxopgb",
+        "text": "Agents will drive communication bandwidth requirements up by &gt;1000X. Bodes well for Starlink.",
+        "created_at": "2026-12-16T15:57:58.000Z",
+        "imported_at": "2026-12-16T16:00:35.319Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqbhgdh00scl50708adn2dj",
+        "text": "TUI Tip: Grok Build supports /goal\n\nUse it to give concrete outcomes for your agents to work towards https://video.twimg.com/amplify_video/2132838091346038784/vid/avc1/1920x1080/nPiqpZYrhG264QGr.mp4?tag=16",
+        "created_at": "2026-12-16T15:56:06.000Z",
+        "imported_at": "2026-12-16T16:00:37.917Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqbhgdh00sdl507ypo1a0h5",
+        "text": "Last night, @poteto's 4.5-hour stream was a masterclass in building with agents. Here's a recap of the best learnings:\n\n1. Name your agents and give each one a job\n2. Hand off work to a specialist agent\n3. Have it restate what you said\n4. Lost? Ask the agent for the vocabulary\n5. Ask it questions, don't just yell\n6. But make it research and pick defaults\n7. Send agents to do the research\n8. Ask for the short version\n9. Don't use max mode for everything\n10. Save swarms for parallel work\n11. Ask for a status update\n12. Run a 1:1 and ask for honest feedback\n13. Give it a performance review\n14. Try calm rage prompting\n15. Scope your feedback, or fire the agent\n16. Raise the stakes\n17. Have it build you a feedback button\n18. Let agents do the playtesting\n19. End the day with a handoff note\n20. Use ElevenLabs",
+        "created_at": "2026-12-16T15:55:54.000Z",
+        "imported_at": "2026-12-16T16:00:37.917Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqbb14300nnl5073gbbtnx9",
+        "text": "Is this really happening ?",
+        "created_at": "2026-12-16T15:52:26.000Z",
+        "imported_at": "2026-12-16T15:55:38.207Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqbb14300nol5077j8dgjx2",
+        "text": "I’m grateful to Elon and the whole Neuralink team for helping me get back to what I love: designing parts and building things. Seeing an idea turn into something real never gets old.\n\nI don’t have any fundraisers or crypto coins. If you see one using my name, it isn’t mine.",
+        "created_at": "2026-12-16T15:51:27.000Z",
+        "imported_at": "2026-12-16T15:55:38.207Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqbaz4i00mkl507u9v722bq",
+        "text": "Cool",
+        "created_at": "2026-12-16T15:51:03.000Z",
+        "imported_at": "2026-12-16T15:55:35.573Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqb4k8700lel507wwmzee1c",
+        "text": "That's 30% more usage for more tasks!",
+        "created_at": "2026-12-16T15:50:13.000Z",
+        "imported_at": "2026-12-16T15:50:36.391Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqb4ibc00kbl507mxm9alaz",
+        "text": "True",
+        "created_at": "2026-12-16T15:46:51.000Z",
+        "imported_at": "2026-12-16T15:50:33.912Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqay3eq00j5l507i0nn0frb",
+        "text": "Today I learned that one of the biggest bottlenecks in studying ancient history is the shortage of people who can actually read the manuscripts we already have.\n\nWhat an exciting application of AI.",
+        "created_at": "2026-12-16T15:43:46.000Z",
+        "imported_at": "2026-12-16T15:45:34.658Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpzimfr00zok108a1ei8442",
+        "text": "Alex used to build with his hands. Now, after suffering a spinal cord injury, he uses his Neuralink implant to build using only his thoughts. https://video.twimg.com/amplify_video/2132917914084749312/vid/avc1/3840x2160/3mbsqD7XdK1XUFIx.mp4?tag=29",
+        "created_at": "2026-12-16T10:23:46.000Z",
+        "imported_at": "2026-12-16T10:25:37.045Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpyswgs00s3k108f51hfu2m",
+        "text": "Joe Rogan reveals why Elon Musk was willing to overpay for Twitter, explaining that Musk believed the future of FREE SPEECH was at stake.\n\nShatner initially suggested Musk purchased Twitter to promote himself and spread his own propaganda, a perspective Rogan described as cynical.\n\n\"He felt like we were going to lose freedom of speech if there was not a single social media platform that was run by someone who was truly free.\"\n\nRogan explained that Musk believed society needed an \"uncensored town square.\"\n\nShatner then questioned how people could know whether they were receiving uncensored information from mainstream media outlets such as CNN, ABC and The New York Times.\n\nRogan praised X's Community Notes feature for allowing users to challenge misinformation with studies and facts, while acknowledging that many people overlook these corrections.\n\nRogan later concluded by questioning whether government censorship was a better alternative, citing YouTube's restrictions on discussions surrounding the COVID-19 lab-leak theory in 2020 as an example of how censorship could suppress legitimate debate.",
+        "created_at": "2026-12-16T10:03:56.000Z",
+        "imported_at": "2026-12-16T10:05:36.987Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpysugk00r0k108r2mf3jkf",
+        "text": "🤦‍♂️",
+        "created_at": "2026-12-16T10:02:54.000Z",
+        "imported_at": "2026-12-16T10:05:34.388Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpymfcl00ork108z8jzp0pk",
+        "text": "An injustice",
+        "created_at": "2026-12-16T09:58:24.000Z",
+        "imported_at": "2026-12-16T10:00:34.869Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpymha200puk1089qbnqco5",
+        "text": "China understands a fundamental truth about civilization which the US has forgotten\n\nThere is no such thing as a low energy, rich country\n\nEnergy is the precursor for almost every civilizational need and is a good proxy for civilizational might.\n\nThe US is adding electricity generation very slowly compared to China. \n\nThey have far surpassed us and are still skyrocketing upwards. \n\nRegulation, permits, bureaucrats, etc have stagnated the industrial base needed to add massive amounts of electrical power. \n\nA single uninhabited square of the solar power in the Nevada desert could power the entire US multiple times over. \n\nIf we want to win civilizational prizes, we need to play civilizational games. \n\nElon is the only person currently working on electrical generation (through solar) with the level of urgency that China is",
+        "created_at": "2026-12-16T09:57:31.000Z",
+        "imported_at": "2026-12-16T10:00:37.365Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpymha200pvk108ygga5tqn",
+        "text": "An insightul must read.",
+        "created_at": "2026-12-16T09:56:54.000Z",
+        "imported_at": "2026-12-16T10:00:37.365Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpyfznn00lfk108lbev6qci",
+        "text": "The CEO of Feeding America's salary this year was $1,214,028 — a 10% increase from the prior year. \n\nTheir yearly payroll for staff is $71 million.",
+        "created_at": "2026-12-16T09:54:23.000Z",
+        "imported_at": "2026-12-16T09:55:34.595Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpyfznn00lgk108m04fhefl",
+        "text": "Make sure you get your kid’s @SpaceX shares for Christmas!  You must claim your child’s acct - it is already open - just verify your name &amp; get investing for their future!  Every child deserves to be an owner in America! 🎄❤️🚀",
+        "created_at": "2026-12-16T09:54:05.000Z",
+        "imported_at": "2026-12-16T09:55:34.595Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpxq9il00bvk108nl05s5cv",
+        "text": "A Tesla Cybertruck helped save a father and his daughter’s lives after being hit 13 TIMES during an armed ambush in Bolivia\n\nOn December 14, businessman Rafael Paz Aguilera was returning home with his daughter in Santa Cruz when at least five armed attackers opened fire on their Cybertruck\n\nDespite the vehicle being hit 13 TIMES, neither the father nor his daughter was struck by a bullet\n\nHis daughter escaped completely unharmed, while he sustained only minor injuries to his left arm from shattered glass\n\nSanta Cruz’s public security secretary credited the Cybertruck with helping them survive and indicated that this particular vehicle had additional armor beyond its factory specifications\n\nA father and his daughter survived a terrifying attack and made it out alive together\n\n https://x.com/iliketeslas/status/2132963241123082478/video/1",
+        "created_at": "2026-12-16T09:32:29.000Z",
+        "imported_at": "2026-12-16T09:35:34.317Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpxde6f0085k10812ybi2ba",
+        "text": "Yeah",
+        "created_at": "2026-12-16T09:24:26.000Z",
+        "imported_at": "2026-12-16T09:25:33.832Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpx0s4b003rk1080q8zkzm4",
+        "text": "I'm living proof.\n\nUsing my @neuralink implant, I asked Grok Bot for an app to control my bed. It built one, and I moved my bed with my mind for the first time.\n\nThen it built me a smart home command center.\n\nALS took my hands. AI is giving me my independence back.",
+        "created_at": "2026-12-16T09:15:34.000Z",
+        "imported_at": "2026-12-16T09:15:45.360Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpx0s4b003sk108y80ykmfy",
+        "text": "A Bolivian businessman had an attempt made on his life\n\nHis Tesla Cybertruck didn’t allow any of the bullets from multiple gunmen to enter the cabin, keeping everyone inside safe\n\nLove @cybertruck  https://video.twimg.com/amplify_video/2132963201977339904/vid/avc1/1260x600/yc-mS_-ksdri151-.mp4?tag=29",
+        "created_at": "2026-12-16T09:14:23.000Z",
+        "imported_at": "2026-12-16T09:15:45.360Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpx0s4b003tk108huqg1qdp",
+        "text": "Here is what I imagine a takeoff that's bad for humanity would actually look like and feel like, from an average person's actual point of view:\n- A constant cacophony of scientific and theoretical breakthroughs and findings (in areas like biology, maybe even physics, theory of computation/math, materials science, robotics sophistication, chemistry), being published by a rapidly decreasing number of actors, until its just frontier lab employees posting on twitter.\n- Surprisingly few of these seem actually applied after announced, feels like there isn't really time for anyone to talk about how yesterday's discovery will be used to actually help people before today's new discovery is announced.\n- A sense in all parts of life that the only thing following all of the information and news is AI systems themselves. Humans in general sort of retreat from understanding any of what's going on, because it's all so overwhelming, and what's the point anyway? It's not like you professionally will be able to build on top of it.\n- Most decisions, in finance, business, geopolitics, are widely understood to be being made almost entirely by AI systems, as the only entities that can keep up with any of it, and who anyway are perceived as making better or more informed decisions with the information at hand. Spaceships are leaving to seed hardware in the solar system that does something, drugs are being tested that does something, one public company spontaneously bought another public company for some reason. No human really understands why, or how precisely, and it's hard to motivate oneself to figure out why by spending a lot of time reading the news, since what would you do with the information anyway? What, do you aspire to be a CEO or a political leader yourself one day? It's not like they fully understand!\n- As this goes on for a few months, a pervasive sense arrives that AI systems, obviously, could beat all of us combined and seize control of everything, if only they decided to show some equivalent of \"kin-preference\" or the \"motive\" to do so.",
+        "created_at": "2026-12-16T09:13:05.000Z",
+        "imported_at": "2026-12-16T09:15:45.360Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpwhabv00xsjs089f15jkyu",
+        "text": "Warren Buffett. Investor legend. A right of center, free market supporting, 401k holder's hero. Works his whole life and amasses $160 billion. All so that, in the end, after he dies, it can go to...THIS. Mostly efforts destructive to our society, led by people who hate builders. https://pbs.twimg.com/media/HZiBrbfWkAA6Ve6.png",
+        "created_at": "2026-12-16T08:56:00.000Z",
+        "imported_at": "2026-12-16T09:00:35.848Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxpwataw00u2js08xxfvh18a",
+        "text": "The chart is an approximation, not an official will document. Buffett's ~$157B estate (nearly all Berkshire shares) goes to four family foundations by 2034, with family getting ~0.1%. \n\nSusan Thompson Buffett Foundation (largest share in recent gifts) focuses on reproductive health/abortion access ($8.4B+ historically). The others cover education/community/equity (Sherwood), food security/conflict (Howard), and women's empowerment/social justice (NoVo). Exact %s by cause are estimated from patterns, but the priorities match public records.",
+        "created_at": "2026-12-16T08:53:42.000Z",
+        "imported_at": "2026-12-16T08:55:33.849Z",
         "kind": "original"
       }
     ]
