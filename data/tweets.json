@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-16T18:25:29.254Z",
-  "total": 7953,
+  "last_updated": "2026-12-17T00:25:40.435Z",
+  "total": 7957,
   "by_date": {
     "2026-05-27": [
       {
@@ -55258,6 +55258,34 @@
       }
     ],
     "2026-12-16": [
+      {
+        "id": "cmxqjp6ji00o3ld08ifhu3kni",
+        "text": "A phenomenon we've seen in predictions made by mathematicians over the last few years:\n\nExperts in a field are often quite bad at understanding the true production function of progress in their domain, and anticipating how future AIs would fit into that production function. \n\nThey're bad at thinking about questions like, \"Even with diminishing returns, how much faster would progress in your field be if there were a million of *you* thinking 100 times faster, living on a server?\"\n\nI know that the production function of mathematics is unusually dependent on pure thought, and thus amenable to huge serial time speedups. \n\nBut this is not a point that most *mathematicians* thought was obvious a year or two ago. \n\nSo why not think there will be similar surprises in many other fields? It's likely that many other fields also have a production function that is surprisingly elastic to more automated labor, but the subject matter experts simply don't see this coming.\n\nKeep this in mind when thinking about how crazy progress over the next year or two could be in material science, biology, robotics production, surveillance, etc etc.",
+        "created_at": "2026-12-16T19:45:47.000Z",
+        "imported_at": "2026-12-16T19:50:35.358Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqjirkm00jwld08rbn4ysnn",
+        "text": "I know I would be banned by now if Elon never bought Twitter and turned it into X. \nActually I was banned and Elon had to unban me: https://pbs.twimg.com/media/HZqHRnZWYAABKvR.jpg",
+        "created_at": "2026-12-16T19:44:52.000Z",
+        "imported_at": "2026-12-16T19:45:36.020Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqh76a8019ykx07lactfemp",
+        "text": "🇬🇧 “The only man they arrested was my father”\n\nA Rotherham Pakistani grooming gang victim has described how police arrested her father when he tried to save her.\n\nIn 2005 she was sexually abused by a group of men for ten weeks. Her father reported her disappearances to South Yorkshire Police more than 200 times. Officers accused the parents of failing to control their daughter.\n\nWhen he found where she was being held, he tried to take her himself. Police arrested him, ordered him not to return, then detained him again when he tried a second time. Years later, several of the men who abused her were sentenced to prison.\n\nThe 2014 Alexis Jay inquiry already documented at least two cases of fathers being arrested while trying to rescue their daughters. In other cases police arrested the underage victims themselves. https://x.com/LBC/status/2132780470597279931/video/1",
+        "created_at": "2026-12-16T18:39:33.000Z",
+        "imported_at": "2026-12-16T18:40:35.973Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxqh0q0s0154kx07t4nat5pr",
+        "text": "The world in 2027 will be even wilder",
+        "created_at": "2026-12-16T18:35:07.000Z",
+        "imported_at": "2026-12-16T18:35:34.973Z",
+        "kind": "original"
+      },
       {
         "id": "cmxqgb1k000xvkx07fyyxqxw8",
         "text": "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks.\n\nIt excels across seven core cyber defense capabilities: vulnerability discovery, exploitation, penetration testing, patching, reverse engineering malware, security operations, and AI red teaming.\n\nTitanium leads ExploitBench PLUS at 63.5% (testing whether AI agents can exploit known bugs in Chrome's JS engine) and tops CWE-bench v2 at patching vulnerabilities with 77.1% pass@1.\n\nAvailable to approved partners through Fairwind Beacon, a new dedicated tier of our Fairwind Program with additional vetting and the strongest security controls.",
