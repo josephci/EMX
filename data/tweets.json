@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-17T22:29:29.225Z",
-  "total": 7980,
+  "last_updated": "2026-12-18T01:46:32.906Z",
+  "total": 7992,
   "by_date": {
     "2026-05-27": [
       {
@@ -55513,6 +55513,41 @@
     ],
     "2026-12-17": [
       {
+        "id": "cmxs7cvoc003hlk08hn8hsrsq",
+        "text": "In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patterns in the vast amount of biological data that scientists have collected. \n\nAI has made this pattern-spotting far easier—in fact, it has now reached a point where it is good enough at spotting patterns that it can arrive at genuinely good ideas for scientific research. Our life sciences team has been working with Claude agents to dig through DNA and other data, and they’ve uncovered tens of thousands of new ideas for scientists to explore. We’re sharing some of the most well-supported (and potentially impactful) ones today as Claude Conjectures.\n\nAll of these ideas still need confirmation, usually by lab experiment. We’ve started testing a few of them in our own lab, but we want the scientific community to join us. So we’re providing up to $100 million in grants and Claude credits to support scientists to explore these conjectures independently.\n\nThe Claude Conjectures project is itself an experiment. We don’t know for sure if this is the right way to work with the scientific community, and we’re very open to feedback on how we could do it in ways that would, ultimately, lead to better science.\n\nIn my essay Machines of Loving Grace, I wrote about how some discoveries have had a disproportionate impact on scientific progress—for example, those that allow us to flexibly yet precisely intervene in biological systems, such as gene editing. Some of the conjectures we’re sharing today have the potential to be such techniques. One is a new family of RNA-guided enzymes that cut DNA (which our researchers have named FRIDGE)—after the Claude agents described it, our team experimentally validated it in just two weeks. We don’t yet know if this will be a useful tool, but this work shows that Claude can help us identify and characterize these systems quickly.\n\nBiology is, to me, the most obvious area where AI can have major benefits for humanity. It is already being applied to several stages of the research process (from helping write grant applications to operating lab machinery), but until now it has only made modest contributions to generating research ideas. These are early days, but we hope that reading Claude Conjectures will convince scientists that this has begun to change.",
+        "created_at": "2026-12-17T23:36:21.000Z",
+        "imported_at": "2026-12-17T23:40:38.356Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxs6aaaf00pml608ikfc2y94",
+        "text": "starting a new cult called effective optimism",
+        "created_at": "2026-12-17T23:06:44.000Z",
+        "imported_at": "2026-12-17T23:10:37.715Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxs63xft00nwl60801h5fu6e",
+        "text": "Dario Amodei says Anthropic could have used Mythos to crush its competitors\n\n\"That thing would have been minting money, and we could have crushed our competitors with it. We chose not to\" https://video.twimg.com/amplify_video/2133644431660072960/vid/avc1/1280x720/naGh28uFbcP6nUC8.mp4?tag=29",
+        "created_at": "2026-12-17T23:05:12.000Z",
+        "imported_at": "2026-12-17T23:05:41.124Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxs63vhc00mul608ffviyr6o",
+        "text": "Congratulations, Tesla Megapack team!",
+        "created_at": "2026-12-17T23:04:29.000Z",
+        "imported_at": "2026-12-17T23:05:38.587Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxs5r0hx00inl608welh5fcj",
+        "text": "So much is happening in AI. Some random musings, many probably wrong https://x.com/i/article/2133660391771426816",
+        "created_at": "2026-12-17T22:55:09.000Z",
+        "imported_at": "2026-12-17T22:55:38.559Z",
+        "kind": "original"
+      },
+      {
         "id": "cmxrzv4v600wol507gdfnfnlx",
         "text": "How many of them are going up in flames, compared with churches ?",
         "created_at": "2026-12-17T20:07:13.000Z",
@@ -55671,6 +55706,57 @@
         "text": "From $920 to $93 on his monthly electricity bill – thanks to solar &amp; Powerwall https://video.twimg.com/amplify_video/2133338713598070784/vid/avc1/3840x2160/ejkGuQBy6a3xbL4C.mp4?tag=29",
         "created_at": "2026-12-17T00:41:13.000Z",
         "imported_at": "2026-12-17T00:45:34.861Z",
+        "kind": "original"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "id": "cmxs95eqp00cvl608m5rfrb4k",
+        "text": "BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “faster than anybody in the history of the world.”\n\n “As you all know, they move faster than anybody in the history of the world with a construction project.” https://video.twimg.com/amplify_video/2133629852016328704/vid/avc1/720x720/G0A3niaF1Tdc4Rsv.mp4?tag=29",
+        "created_at": "2026-12-18T00:29:58.000Z",
+        "imported_at": "2026-12-18T00:30:49.047Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxs95eqp00cwl608r88755di",
+        "text": "Another survivor of Muslim rape gangs told the panel that she was gang raped at taxi offices and takeaways at 14yrs old and \"authorities\" ignored it.\n\nMake no bones about it, this is mirrored in every town and city and still ongoing. \n https://video.twimg.com/amplify_video/2133686504673136640/vid/avc1/1920x1080/F958qZ9iQssQzYll.mp4?tag=29",
+        "created_at": "2026-12-18T00:29:49.000Z",
+        "imported_at": "2026-12-18T00:30:49.047Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxs95eqp00cxl608cwn6712q",
+        "text": "Transporting Super Heavy Booster 24 to Launch Complex 39A (LC-39A) at NASA’s Kennedy Space Center in Florida. The booster will undergo initial checkouts today before the first propellant loading operation, which is targeted to take place on Friday https://pbs.twimg.com/media/HZwj4ZhWQAApMq2.jpg",
+        "created_at": "2026-12-18T00:29:21.000Z",
+        "imported_at": "2026-12-18T00:30:49.047Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxs95eqp00cyl608qh6v0ksg",
+        "text": "Used Tesla prices are continuing to rise, more than any other major automaker on the market.\n\nSelf-Driving is becoming a major factor in what people are willing to pay.\n\nYoY increases: \n• Cybertruck: 19.7%\n• Model 3: 19%\n• Model S: 6.8%\n• Model X: 21%\n• Model Y: 19.5% https://pbs.twimg.com/media/HZwbI2OWsAAhZyM.jpg",
+        "created_at": "2026-12-18T00:28:59.000Z",
+        "imported_at": "2026-12-18T00:30:49.047Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxs8yvs3008tl608fy0ysaqc",
+        "text": "Yes",
+        "created_at": "2026-12-18T00:22:32.000Z",
+        "imported_at": "2026-12-18T00:25:44.534Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxs8fgjd003gl608xjge3sg2",
+        "text": "The computing capacity of AI chips sold globally each quarter is doubling every ~9 months, according to @EpochAIResearch. https://pbs.twimg.com/media/HZwZXxSW8AAphJ2.png",
+        "created_at": "2026-12-18T00:05:57.000Z",
+        "imported_at": "2026-12-18T00:10:38.326Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxs890r9001ql608v81cmchb",
+        "text": "I was criticized in 2004 for warning that Muslim immigration and Europe’s declining birth rate would transform the Continent. Now that transformation is well underway. 1/5",
+        "created_at": "2026-12-18T00:01:38.000Z",
+        "imported_at": "2026-12-18T00:05:37.937Z",
         "kind": "original"
       }
     ]
