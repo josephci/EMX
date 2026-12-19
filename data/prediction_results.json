@@ -610,5 +610,17 @@
     "hit": 0,
     "leadH": 9.2,
     "scored": "2026-12-16T18:25:29.894Z"
+  },
+  {
+    "title": "Elon Musk # tweets December 17 - December 19, 2026?",
+    "settle": "2026-12-19T17:00:00Z",
+    "predBucket": "115-139",
+    "lo": 115,
+    "hi": 139,
+    "predMid": 119,
+    "actual": 115,
+    "hit": 1,
+    "leadH": 3.9,
+    "scored": "2026-12-19T17:31:32.004Z"
   }
 ]
