@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-19T06:57:52.840Z",
+  "last_updated": "2026-12-19T13:03:52.012Z",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "net": "2026-12-19T08:53:00Z",
-      "status": "Go",
+      "net": "2026-12-19T11:18:00Z",
+      "status": "In Flight",
       "pad": "Space Launch Complex 40",
       "location": "Cape Canaveral SFS, FL, USA"
     },
