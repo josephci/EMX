@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-20T14:42:39.902Z",
-  "total": 8123,
+  "last_updated": "2026-12-20T18:49:49.831Z",
+  "total": 8134,
   "by_date": {
     "2026-05-27": [
       {
@@ -56589,6 +56589,83 @@
       }
     ],
     "2026-12-20": [
+      {
+        "id": "cmxw6s6uk0069jq08ruzr96x1",
+        "text": "Allowing us to improve Grok Bot would be super appreciated!\n\nOn Wednesday this week, I will do an hour of Q&amp;A with the SpaceX team about what we can do to make Bot more useful.",
+        "created_at": "2026-12-20T18:31:16.000Z",
+        "imported_at": "2026-12-20T18:35:37.765Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxw56c6j0099l208c11samwd",
+        "text": "True",
+        "created_at": "2026-12-20T17:49:34.000Z",
+        "imported_at": "2026-12-20T17:50:38.627Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxw56c6j009al208bk4x9cyb",
+        "text": "Much appreciated!",
+        "created_at": "2026-12-20T17:46:23.000Z",
+        "imported_at": "2026-12-20T17:50:38.627Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxw4zuol007kl208r5azwy65",
+        "text": "/btw",
+        "created_at": "2026-12-20T17:42:46.000Z",
+        "imported_at": "2026-12-20T17:45:36.015Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxw4ttmz005vl208f58a03rn",
+        "text": "Interesting",
+        "created_at": "2026-12-20T17:36:58.000Z",
+        "imported_at": "2026-12-20T17:40:54.730Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxw1szy600bvjn08ifa0qhff",
+        "text": "Tesla plans to hire thousands of additional workers at its Giga Berlin factory as it expands production to include Cybercab in 2029, plant manager André Thierig said.\n\n\"I'm fairly certain that a substantial four-digit number of additional employees will be needed.\" The factory currently employs around 13,000 people.\n\nTesla previously said it plans to invest around €3 billion ($3.2 billion) in a new production building at the site, which could eventually manufacture up to 1 million Cybercabs. Construction is due to begin in Spring 2027. https://finance.yahoo.com/small-business/articles/tesla-plant-manager-expects-thousands-064832812.html",
+        "created_at": "2026-12-20T16:14:26.000Z",
+        "imported_at": "2026-12-20T16:16:17.404Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxw1szy600bwjn08ngpu00xi",
+        "text": "Tesla FSD (Supervised) recorded a 67% LOWER collision rate than manual driving across 12 EU countries 🇪🇺\n\nTesla’s European safety data covers 226.2 MILLION kilometers driven with FSD between April 10 and December 1, 2026\n\nThe results are remarkable\n\n• 67% lower overall collision rate\n• 79% lower collision rate on highways\n• 46% lower collision rate on non-highway roads\n\nAverage distance traveled per collision\n\n• FSD - 5.26 MILLION km\n• Manual driving - 1.75 MILLION km\n\nTesla also recorded\n\n• 13.3x fewer automatic emergency braking events\n• 9.2x less harsh acceleration\n• 8.8x less harsh braking\n• 8.4x fewer hard swerves\n\nOn December 15, EU member states voted in favor of Tesla Assisted Driving, formerly known as FSD (Supervised), bringing it a major step closer to availability across all 27 EU countries\n\nAs Tesla expands FSD across Europe, the potential to prevent accidents, reduce injuries and save lives is enormous",
+        "created_at": "2026-12-20T16:12:56.000Z",
+        "imported_at": "2026-12-20T16:16:17.404Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxw1szy600bxjn085lbj6ljt",
+        "text": "Elon Musk clarifies how Grok Bot uses data for improvement: the focus is on reviewing failure cases to identify bugs, rather than broadly learning from every user interaction.\n\nHe compares the approach to Tesla FSD training, where rare mistakes provide more valuable learning examples than routine successful outcomes.\nBy analyzing errors and incomplete tasks, Grok Bot can identify weaknesses and make targeted improvements.\n\nThe goal is to improve Grok Bot’s reliability and performance through continuous learning from mistakes.",
+        "created_at": "2026-12-20T16:12:37.000Z",
+        "imported_at": "2026-12-20T16:16:17.404Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxvzztli0146l108055tefif",
+        "text": "True 😂",
+        "created_at": "2026-12-20T15:24:08.000Z",
+        "imported_at": "2026-12-20T15:25:36.534Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxvzztli0147l1084ev3u1u8",
+        "text": "“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes. \n\nIt’s like Tesla FSD:\n\nWe don’t need another million easy examples where the AI/SI gets everything right.\n\nWhat we need to improve Grok Bot are cases where it got something wrong or failed to complete a task, so that we can fix the bug.",
+        "created_at": "2026-12-20T15:23:48.000Z",
+        "imported_at": "2026-12-20T15:25:36.534Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxvzte3x011kl108jh1ckrvh",
+        "text": "Yeah",
+        "created_at": "2026-12-20T15:18:20.000Z",
+        "imported_at": "2026-12-20T15:20:36.515Z",
+        "kind": "original"
+      },
       {
         "id": "cmxvfmsh500trl908ifzg8870",
         "text": "Treat Grok @Bot like a smart person",

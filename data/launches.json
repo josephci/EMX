@@ -1,22 +1,15 @@
 {
-  "last_updated": "2026-12-20T14:42:39.331Z",
+  "last_updated": "2026-12-20T18:49:49.392Z",
   "launches": [
     {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-20T20:59:29Z",
-      "status": "Go",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA"
-    },
-    {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-20T21:00:00Z",
+      "net": "2026-12-20T21:01:29Z",
       "status": "Go",
       "pad": "Orbital Launch Pad 2",
       "location": "SpaceX Starbase, TX, USA"
     },
     {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "net": "2026-12-23T20:02:00Z",
       "status": "Go",
       "pad": "Space Launch Complex 4E",
@@ -25,6 +18,13 @@
     {
       "name": "Falcon 9 Block 5 | USSF-494",
       "net": "2026-12-28T01:48:00Z",
+      "status": "Go",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "net": "2026-12-30T18:21:00Z",
       "status": "Go",
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA"
