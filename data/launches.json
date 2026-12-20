@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T23:31:56.611Z",
+  "last_updated": "2026-12-20T02:22:42.593Z",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -10,7 +10,7 @@
     },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-20T20:45:00Z",
+      "net": "2026-12-20T20:59:29Z",
       "status": "Go",
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA"
