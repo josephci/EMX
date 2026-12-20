@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-20T18:49:49.831Z",
-  "total": 8134,
+  "last_updated": "2026-12-20T22:14:14.804Z",
+  "total": 8140,
   "by_date": {
     "2026-05-27": [
       {
@@ -56589,6 +56589,48 @@
       }
     ],
     "2026-12-20": [
+      {
+        "id": "cmxwc52uf00k4jm08yvm36gir",
+        "text": "Postponing Starship launch to tomorrow. \n\nSeveral issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.",
+        "created_at": "2026-12-20T21:04:12.000Z",
+        "imported_at": "2026-12-20T21:05:37.181Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxwaw5gu003mjm085rslrlmm",
+        "text": "Growing up is realizing that Hitler being labeled “right wing” is the result of decades of far-left academic propaganda.\n\nHitler was a failed art student and vegetarian who admired Islam, hated Jews and the wealthy and blamed all of his problems on them, while promoting ‘economic equality.’\n\nHe was basically a modern-day DSA activist.",
+        "created_at": "2026-12-20T20:28:09.000Z",
+        "imported_at": "2026-12-20T20:30:41.068Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxwapoed0013jm08nqi9z1nu",
+        "text": "@XMoney is amazing. It works when my other annual-fee credit cards fail.",
+        "created_at": "2026-12-20T20:22:02.000Z",
+        "imported_at": "2026-12-20T20:25:39.003Z",
+        "kind": "reply"
+      },
+      {
+        "id": "cmxwapm1y0001jm08hzpcfga4",
+        "text": "Thanks!",
+        "created_at": "2026-12-20T20:21:30.000Z",
+        "imported_at": "2026-12-20T20:25:35.975Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxwajy8n016djq08md8or0wr",
+        "text": "Go for propellant load. Teams will soon begin loading Starship with ~12 million pounds of liquid oxygen and liquid methane",
+        "created_at": "2026-12-20T20:16:28.000Z",
+        "imported_at": "2026-12-20T20:21:11.819Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxw8eew900objq08wf3bpmqt",
+        "text": "Grok Bot is increasingly useful to humanity which is the ultimate goal of SI",
+        "created_at": "2026-12-20T19:18:37.000Z",
+        "imported_at": "2026-12-20T19:20:54.246Z",
+        "kind": "original"
+      },
       {
         "id": "cmxw6s6uk0069jq08ruzr96x1",
         "text": "Allowing us to improve Grok Bot would be super appreciated!\n\nOn Wednesday this week, I will do an hour of Q&amp;A with the SpaceX team about what we can do to make Bot more useful.",
