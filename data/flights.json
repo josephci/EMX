@@ -76,5 +76,11 @@
     "type": "landing",
     "reg": "N272BG",
     "w": 134
+  },
+  {
+    "time": "2026-12-22T21:26:53.568Z",
+    "type": "takeoff",
+    "reg": "N272BG",
+    "w": 140
   }
 ]
