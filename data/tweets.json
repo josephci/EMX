@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-21T23:30:21.304Z",
-  "total": 8195,
+  "last_updated": "2026-12-22T04:13:37.823Z",
+  "total": 8202,
   "by_date": {
     "2026-05-27": [
       {
@@ -56809,6 +56809,13 @@
     ],
     "2026-12-21": [
       {
+        "id": "cmxxxnpin011al008ccc13vwe",
+        "text": "Shareholder Kids watching spacex launches now https://pbs.twimg.com/media/HaF9PUuWQAAlcJo.jpg",
+        "created_at": "2026-12-21T23:55:25.000Z",
+        "imported_at": "2026-12-21T23:55:44.489Z",
+        "kind": "original"
+      },
+      {
         "id": "cmxxvozup00bll0082eh8zba4",
         "text": "Starlink enabling real-time video streaming from orbit 🛰️🚀",
         "created_at": "2026-12-21T23:00:17.000Z",
@@ -57184,6 +57191,50 @@
         "text": "Tuftians would agree. Maximizing the data-pixel ratio means treating engagement metrics as secondary metadata\n\nThe primary purpose of the timeline is the substance of the posts themselves\n\nLet those shine",
         "created_at": "2026-12-21T00:05:31.000Z",
         "imported_at": "2026-12-21T00:05:44.323Z",
+        "kind": "original"
+      }
+    ],
+    "2026-12-22": [
+      {
+        "id": "cmxy5cvic0119i908tmv0ddji",
+        "text": "maybe the best argument for this is Elon is basically never wrong on his repeated predictions, just early, and only early usually on the order of a handful of years. that should freak you out a bit\n\nDemis and Sam and Dario were worrying about benefit redistribution and loss of control 10 years ago, in the same breath as they were talking about AI solving hard problems in math and performing white collar work. hmm",
+        "created_at": "2026-12-22T03:29:28.000Z",
+        "imported_at": "2026-12-22T03:31:15.963Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxy55obb00zji9084s2de1by",
+        "text": "Starship performs its orbital insertion burn and is now orbiting Earth https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/3840x2160/brN0CdEOnyL9ppUK.mp4?tag=29",
+        "created_at": "2026-12-22T03:24:25.000Z",
+        "imported_at": "2026-12-22T03:25:40.054Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxy507zo00vli908sqizah0s",
+        "text": "Liftoff and return of Super Heavy Booster 23, the first V3 booster to launch and return for catch https://pbs.twimg.com/media/HaGlNdbWAAA6Ayd.jpg",
+        "created_at": "2026-12-22T03:20:38.000Z",
+        "imported_at": "2026-12-22T03:21:25.614Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxy4n26u00q1i908jpyztlbq",
+        "text": "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
+        "created_at": "2026-12-22T03:08:54.000Z",
+        "imported_at": "2026-12-22T03:11:11.572Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxy0pkai00g8l508zfin310x",
+        "text": "Starship is changing how humanity launches to space. Full and rapid reusability will make space access look like air travel—thousands of vehicles moving safely through the skies. After Flight 15’s first return and tower catch, a new era is underway https://video.twimg.com/amplify_video/2135116312816803840/vid/avc1/3840x2160/Pe6Wz2Qk61cnTadB.mp4?tag=29",
+        "created_at": "2026-12-22T01:20:51.000Z",
+        "imported_at": "2026-12-22T01:21:09.881Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmxy0pkai00g9l508nx9fnkll",
+        "text": "Huge respect to Airbnb co-founder @jgebbia, who continues to show what DOGE could have and should have been.\n\nNow America's Chief Design Officer, Joe Gebbia is today announcing another small improvement to make gov't work better: allowing those who get married to change their name online rather than going to a Soc Sec office.\n\nGebbia joined DOGE in early 2025 as an opportunity to serve his country and make government work better. His first project wasn’t slashing jobs but the decidedly unsexy work of digitizing the federal employee retirement system. He soon transferred to head the National Design Studio.\n\nSince then, he and his team have launched America .gov that serves as an AI-powered version of 311 for the federal government. They've enabled first time passport applications to be made online and built the user interfaces for TrumpRx and Trump Accounts among others.\n\nAfter the debacle of Healthcare .gov in 2013, the fed gov't has been desperate to build the technical capabilities to manage projects in-house rather than rely on outside contractors. Gebbia and his team can now do it better and cheaper. That's actual government efficiency.",
+        "created_at": "2026-12-22T01:20:41.000Z",
+        "imported_at": "2026-12-22T01:21:09.881Z",
         "kind": "original"
       }
     ]
