@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T17:10:19.185Z",
+  "last_updated": "2026-12-24T22:03:31.415Z",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -17,15 +17,8 @@
     },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "net": "2026-12-30T18:21:00Z",
+      "net": "2027-01-02T17:38:00Z",
       "status": "Go",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA"
-    },
-    {
-      "name": "Falcon 9 Block 5 | NROL-195",
-      "net": "2027-01-03T08:50:00Z",
-      "status": "TBC",
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA"
     },
@@ -49,6 +42,13 @@
       "status": "TBD",
       "pad": "Space Launch Complex 40",
       "location": "Cape Canaveral SFS, FL, USA"
+    },
+    {
+      "name": "Falcon 9 Block 5 | NROL-195",
+      "net": "2027-01-31T00:00:00Z",
+      "status": "TBD",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA"
     },
     {
       "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
