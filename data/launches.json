@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-24T02:56:07.174Z",
+  "last_updated": "2026-12-24T10:04:11.990Z",
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-24T19:47:00Z",
+      "net": "2026-12-26T19:18:00Z",
       "status": "Go",
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA"
