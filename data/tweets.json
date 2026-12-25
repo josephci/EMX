@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-24T22:03:31.558Z",
-  "total": 8391,
+  "last_updated": "2026-12-25T02:22:57.797Z",
+  "total": 8408,
   "by_date": {
     "2026-05-27": [
       {
@@ -58250,6 +58250,41 @@
     ],
     "2026-12-24": [
       {
+        "id": "cmy27t39l00ssjv083t49stuw",
+        "text": "A friend loaned me their @Tesla  for four days. FSD’d most the time. I can’t go back. Between high grok bot utilization for our companies and FSD there’s simply no other vehicle that makes sense. Quality of life through the roof - and quality time with my kids way up. @elonmusk is right. Once experienced everything else is a horse and buggy. I pick up my Tesla tomorrow. 🫡",
+        "created_at": "2026-12-24T23:45:43.000Z",
+        "imported_at": "2026-12-24T23:50:56.455Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy248iob010djv07xwcj5l4i",
+        "text": "China is making a lot of smart moves",
+        "created_at": "2026-12-24T22:10:12.000Z",
+        "imported_at": "2026-12-24T22:10:57.799Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy248kpz011fjv07n30f6mnr",
+        "text": "Can’t wait for people to try this. It is a massive quality of life improvement.",
+        "created_at": "2026-12-24T22:09:36.000Z",
+        "imported_at": "2026-12-24T22:11:00.455Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy248kpz011gjv07gdqqweid",
+        "text": "@elonmusk on why you should reason from first principles rather than by analogy.\n\n\"I think it's also important to reason from first principles rather than by analogy. It's kind of mentally easier to reason by analogy rather than from first principles, but first principles is kind of a physics way of looking at the world, and what that really means is you kind of boil things down to the most fundamental truths and say, okay, what are we sure is true or as sure as possible is true, and then reason up from there. That takes a lot more mental energy.\"\n\nVideo: Kevin Rose (2012)",
+        "created_at": "2026-12-24T22:09:07.000Z",
+        "imported_at": "2026-12-24T22:11:00.455Z",
+        "kind": "reply"
+      },
+      {
+        "id": "cmy248iob010bjv07pmpakt2q",
+        "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.",
+        "created_at": "2026-12-24T22:08:59.000Z",
+        "imported_at": "2026-12-24T22:10:57.799Z",
+        "kind": "original"
+      },
+      {
         "id": "cmy23conw00lfjv07c0wi44oz",
         "text": "My wife and I explained to our five year old over lunch today that he’s now a @SpaceX shareholder. We walked him through what it all means and how it came to be. \n\nHe thought for a minute, then began to cry. He thinks rockets are the greatest thing in the world. \n\nCheers, @elonmusk.",
         "created_at": "2026-12-24T21:45:20.000Z",
@@ -58562,6 +58597,92 @@
         "text": "Grok @Bot rocks",
         "created_at": "2026-12-24T03:01:06.000Z",
         "imported_at": "2026-12-24T03:05:39.004Z",
+        "kind": "original"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "id": "cmy2a4pe700agjv08wifft9es",
+        "text": "Exactly",
+        "created_at": "2026-12-25T00:55:26.000Z",
+        "imported_at": "2026-12-25T00:55:57.574Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy29rfog001yjv08lcabjj9e",
+        "text": "You can enable your Tesla to make joyous sounds &amp; greetings",
+        "created_at": "2026-12-25T00:40:37.000Z",
+        "imported_at": "2026-12-25T00:45:38.458Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy29l262000njv08uftt7pzt",
+        "text": "Merry Christmas! 🎄  https://video.twimg.com/amplify_video/2136114864984899584/vid/avc1/1080x1920/ZLc8n-jB3Mny-dbc.mp4?tag=29",
+        "created_at": "2026-12-25T00:36:53.000Z",
+        "imported_at": "2026-12-25T00:40:41.012Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy29f8g701i6jv08tcixpjab",
+        "text": "Women love the safety and security of riding in a driverless Tesla Robotaxi https://video.twimg.com/amplify_video/2136138424457580544/vid/avc1/944x1812/yZU0ee32nXkbd1KP.mp4?tag=29",
+        "created_at": "2026-12-25T00:35:37.000Z",
+        "imported_at": "2026-12-25T00:36:09.212Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy291tnf01cajv089c402fyh",
+        "text": "Defeated 1st boss in PoE2 by punching him in the butt 🤣 https://video.twimg.com/amplify_video/2136250528635998208/vid/avc1/2560x1600/C1xEXEGbaD-ZFc9g.mp4?tag=29",
+        "created_at": "2026-12-25T00:24:48.000Z",
+        "imported_at": "2026-12-25T00:25:43.504Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy291rtc01b5jv08pg3nd3kw",
+        "text": "For most people, telling them your car can drive itself better than humans is like saying you have a cat that can sing &amp; dance: has to be experienced to be believed",
+        "created_at": "2026-12-25T00:24:40.000Z",
+        "imported_at": "2026-12-25T00:25:41.127Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy28vdxx019ujv087rj1xq8i",
+        "text": "Wishing you a Merry Christmas from us 🛷🎄\n\nThank you to our owners, supporters &amp; employees 💫 https://pbs.twimg.com/media/HaQyl10a4AACJ9z.jpg",
+        "created_at": "2026-12-25T00:18:37.000Z",
+        "imported_at": "2026-12-25T00:20:43.209Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy28vdxx019vjv08b21s25yp",
+        "text": "Dear Tesla, please stop.\n\nYou are shipping holographic tap to park updates in FSD v15.2 every few days while other automakers still need a dealership visit to fix a laggy Bluetooth menu.\n\nYou are genuinely making the entire auto industry look helpless. At least pretend to slow down so they can catch their breath. https://x.com/SawyerMerritt/status/2136177400849572074/video/1",
+        "created_at": "2026-12-25T00:18:17.000Z",
+        "imported_at": "2026-12-25T00:20:43.209Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy28paiy016njv08c3gjszf4",
+        "text": "(While naked and only wearing sandals 👀)",
+        "created_at": "2026-12-25T00:12:10.000Z",
+        "imported_at": "2026-12-25T00:15:58.847Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy28ijnf012sjv08fnkj5y6x",
+        "text": "(Used Grok Bot to compress and speed up the video and add the sound track)",
+        "created_at": "2026-12-25T00:08:26.000Z",
+        "imported_at": "2026-12-25T00:10:44.083Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy28igtw0113jv089gw8x4n3",
+        "text": "⚔️ Kekius Maximus ⚔️",
+        "created_at": "2026-12-25T00:05:48.000Z",
+        "imported_at": "2026-12-25T00:10:40.424Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy28c2w300zajv082q4xiz0k",
+        "text": "Defeated 1st boss in PoE2 by punching him in the butt 🤣 https://video.twimg.com/amplify_video/2136250528635998208/vid/avc1/2560x1600/C1xEXEGbaD-ZFc9g.mp4?tag=29",
+        "created_at": "2026-12-25T00:02:18.000Z",
+        "imported_at": "2026-12-25T00:05:42.435Z",
         "kind": "original"
       }
     ]
