@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-26T01:45:53.528Z",
-  "total": 8453,
+  "last_updated": "2026-12-26T07:50:00.892Z",
+  "total": 8466,
   "by_date": {
     "2026-05-27": [
       {
@@ -58974,6 +58974,97 @@
       }
     ],
     "2026-12-26": [
+      {
+        "id": "cmy3xyc8o0191kx08gupot3kk",
+        "text": "translating elon's tweet into normal english:\n\n- \"3.6t looped (k=2)\" = a massive ai brain that runs thoughts through itself twice so it thinks deeper without needing twice the hardware\n- \"130t token horizon\" = the crazy amount of data it studies while training\n- \"c/c++ stack vs old jax\" = they threw out standard ai training software and rebuilt it from scratch to run 220,000 nvidia chips at once (old setup maxed out at 45,000)\n- \"~20 days vs 6+ months\" = what used to take half a year now takes 3 weeks\n\nthis is the exact same move google made before its breakout. if xai can train 18 giant models a year while rivals train 2 or 3, they won't stay behind for long",
+        "created_at": "2026-12-26T04:49:38.000Z",
+        "imported_at": "2026-12-26T04:50:37.557Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3xfccx011ikx080myh9717",
+        "text": "I studied the American consumer for a long time about their attitudes towards buttons, argued with Mercedes-Benz engineers about buttons, and had many other arguments or discussions about buttons, including with Wassym Bensaid, who used to run software for Rivian. Actually, Phil Beisel @pbeisel told me he tried to get rid of buttons, but there is so much inertia in the auto industry to keep adding buttons. And I'm talking about physical buttons.\n\nWhen you get into a Cybercab, try to find the buttons. There are a few, but they're hidden well: a couple underneath the screen, and two more in the doors for the handles.\n\nI won't be shocked if Elon figures out how to get rid of every button in new vehicles from now on. He already got rid of the steering wheel. He's good at getting rid of things.\n\nThis will be a trend at the Consumer Electronics Show: products will have fewer and fewer buttons. \n\nWhy do you need a button? There's no reason for buttons in products anymore. As they get smarter, you all will figure that out.",
+        "created_at": "2026-12-26T04:33:20.000Z",
+        "imported_at": "2026-12-26T04:35:51.242Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3vzvvc00eekx08lswsjkij",
+        "text": "FSD v15.2 tap to park at a supercharger! You can now pick exactly which spot you want to park in https://video.twimg.com/amplify_video/2136663893972066304/vid/avc1/3840x2160/xw7k0iw2dzfJ0GNT.mp4?tag=29",
+        "created_at": "2026-12-26T03:52:37.000Z",
+        "imported_at": "2026-12-26T03:55:50.417Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3v9uao002gkx08e7mxhyl6",
+        "text": "This explains why Grok 4.8 is taking forever to come out, and 4.7 is so old now.\n\nThey have been spending time making a custom stack that can scale to an insane number of GPUs, which can allow Grok to catch up and leap ahead of the other AI competitors. But compared to things like PyTorch or JAX, which are much slower... a custom stack probably isn't as flexible. \n\nThe problem is that when changing the model's architecture, you have to rewrite a lot of the low-level C++ kernels to make it work, but then what you gain is maximum efficiency that leaves PyTorch in the dust.\n\nSo, they are betting on this specific model architecture because if a new model design breakthrough happens, they'll have to rewrite the stack to keep up.  \n\nBut... this also means that SpaceX has rare top-level talent because there really aren't that many people who can do this, while having a team that can keep up with the eventual bugs and crashes that will happen even from thermal throttling or cores inexplicably underperforming in that many GPUs. \n\nThe reason why other architectures like PyTorch, or JAX can't scale to so many GPUs is because of these straggler cores causing hiccups, thermal, logic, bit flips etc... At 20k or so, it can be tolerable, but at over 200k it becomes a massive problem... and routing all that data through a supercluster just isn't efficient with PyTorch.\n\nSo potentially, SpaceX can train a new massive model every month as they scale with even more GPUs. \n\nAnother thing I also wonder is if they are building this stack specifically for the data centers in space? Because things like JAX or PyTorch definitely won't work with these optical satellite links and compute synchronization lag.",
+        "created_at": "2026-12-26T03:31:57.000Z",
+        "imported_at": "2026-12-26T03:35:35.328Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3v3fax000nkx08vupu1yvl",
+        "text": "🚨 Tesla Full Self-Driving v15.2 Tap to Go feature:\n\n-Use Reality View and Tap a Spot\n-Wait for Spot to be Confirmed\n-Tap Hologram to change orientation\n\nAwesome job @TeslaSI!! https://video.twimg.com/amplify_video/2136657213854814208/vid/avc1/2160x3840/_WN3C2hWsKpdAXCH.mp4?tag=29",
+        "created_at": "2026-12-26T03:26:17.000Z",
+        "imported_at": "2026-12-26T03:30:35.960Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3ux0eb01iwjn08b8ftsmrx",
+        "text": "True 🤣 https://pbs.twimg.com/media/HabIVR-XEAAAg3h.jpg",
+        "created_at": "2026-12-26T03:22:19.000Z",
+        "imported_at": "2026-12-26T03:25:36.698Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3uqj7t01e0jn08l8hiwiqn",
+        "text": "Happy holidays Elon!  I just landed at SFO and saw your wonderful reminiscences. Those were fun times when two college grads drove, no FSD, across America and talked about everything, from electric cars, space travel, energy storage, nano-fabrication, to world languages. We visited many interesting places along the way, including the St. Louis arch, and the newly completed Denver International Airport with its non-working luggage handling system.",
+        "created_at": "2026-12-26T03:19:22.000Z",
+        "imported_at": "2026-12-26T03:20:34.505Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3uqj7t01e1jn087rf29lbv",
+        "text": "Tesla FSD V15.2 is now starting to roll out. Downloading now on my Model Y.\n\nThis version lets you tap on the screen and tell FSD where to park, where to pull over, or exit a garage. You can also choose whether your car backs into a parking spot or pulls in forward. https://pbs.twimg.com/media/Habf9tYXkAA2PPY.jpg",
+        "created_at": "2026-12-26T03:16:38.000Z",
+        "imported_at": "2026-12-26T03:20:34.505Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3uk49r01c7jn08ophhxur7",
+        "text": "Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software keeping it running\n\nHere's a clear breakdown of what Elon shared earlier today that anyone can understand:\n\nElon Musk explained that SpaceX is training a 3.6 trillion-parameter Grok model on 220,000 GPUs in ~20 days, and the real limit isn't computing power. It's the network between the chips\n\n1. What started this\n\nOn Dec 25, Elon shared that the 3.6T \"looped\" model had started training, with ~20 days to completion\n\nHe followed up with the specs: a ~130 trillion token training plan, 220,000 NVIDIA GB300 GPUs, and a new C/C++ software stack. Tokens are the small chunks of text a model learns from. The clunky old JAX stack couldn't scale beyond ~45k GPUs, had many other issues, and would have taken over 6 months\n\n2. The \"~2.5e26\" reply\n\nA researcher estimated the run at 1 to 2 × 10²⁶ FLOPs. Elon replied: \"~2.5e26\", higher than the estimate, without explaining why\n\nA FLOP is one basic math operation (a multiply or add). 2.5e26 is 2.5 × 10²⁶, or 250 septillion operations, which is the total math behind this run\n\n3. What \"looped\" means\n\nA looped model reuses some of its layers, passing data through them more than once\n\n\"k=2\" means two passes. As Elon noted, k can be set to 1, 2 or more, letting the model use more or less \"effort\" per answer\n\nOn Dec 22, Elon pointed out that 3.6T is \"too big to serve efficiently\", but will be \"a great teacher / RL evaluator\". RL is reinforcement learning, where a model improves through feedback on its answers\n\n4. BF16 vs NVFP4: the size of the numbers\n\nThis run uses BF16 as its \"smallest unit\"\n\n• BF16 is a 16-bit number format, a common and stable choice for training.\n• NVFP4 is NVIDIA's 4-bit format, where every 16 small values share a scaling factor to keep accuracy\n\nLike a rough delivery note taking a quarter of the space of a detailed one, fewer bits mean less data to store and move. An \"optimally quantized\" run using NVFP4 where possible \"would be much faster\". That's a future upgrade, not used here\n\n5. Why the network is the bottleneck\n\n220,000 GPUs must share results at every step\n\n• NVLink is NVIDIA's ultra-fast link between GPUs inside a rack\n• Ethernet connects racks across the data center\n\nNVLink and Ethernet are \"major limiting factors\", even with \"plenty of excess compute\". It's like fast chefs waiting on slow delivery trucks\n\nInside a GB300 rack, NVIDIA quotes ~1.8 TB/s of NVLink bandwidth per GPU, versus ~800 Gb/s (0.1 TB/s) out of each GPU over the network. Traffic leaving the rack moves much more slowly. Smaller numbers mean smaller messages, which is why Elon tied NVFP4 directly to network speed\n\n6. Straggler GPUs\n\nTraining is synchronized: the cluster moves to the next step only when every GPU finishes\n\nA \"straggler\" is a slower GPU that makes everyone wait. At 220,000 GPUs, finding and fixing or removing slow ones becomes, in Elon's words, \"very hard\"\n\n7. The surprise: Starlink software\n\nElon gave \"special acknowledgement\" to the Starlink software team. Their experience moving data between satellites helped \"solve flappy links and reduce packet overhead\"\n\n• A flappy link is a connection that keeps dropping and coming back.\n• Packet overhead is the extra data spent on labels and delivery info around the payload\n\nAs Elon emphasized, the run \"would not be possible without using Starlink software for the training networking layer\"\n\n8. Why it matters\n\nThe headline is 20 days. The deeper point is where the limits are: moving data between chips, keeping every GPU healthy, and writing networking software that survives unreliable links\n\nElon summed it up himself: \"Lot of room for improvement here\"",
+        "created_at": "2026-12-26T03:11:52.000Z",
+        "imported_at": "2026-12-26T03:15:35.200Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3uk49r01c8jn08an0v2j1r",
+        "text": "I love our cpp trainer",
+        "created_at": "2026-12-26T03:11:32.000Z",
+        "imported_at": "2026-12-26T03:15:35.200Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3u0vdi014xjn08b4f33zgz",
+        "text": "the thing i appreciate most about elon is that unlike other CEOs, he remains an engineer at heart\n\nive witnessed many times in meetings how he expresses his interest to learn the core details of every issue, leaving no stone unturned",
+        "created_at": "2026-12-26T02:58:16.000Z",
+        "imported_at": "2026-12-26T03:00:37.133Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3u0vdi014yjn08bmxzr0ht",
+        "text": "Start self-driving with Grok now rolling out in Tesla Self-Driving 15.2!!! This is too cool. https://pbs.twimg.com/media/HabevfIbMAEcI2B.jpg",
+        "created_at": "2026-12-26T02:57:14.000Z",
+        "imported_at": "2026-12-26T03:00:37.133Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3thl2t00v3jn08kzuq1v6k",
+        "text": "@maciekmikula The team vibe and execution has become excellent and you are one of the key reasons why. Much appreciated!\n\nTalent density of the core training team is great. We are locked in.",
+        "created_at": "2026-12-26T02:40:28.000Z",
+        "imported_at": "2026-12-26T02:45:37.391Z",
+        "kind": "reply"
+      },
       {
         "id": "cmy3onx0r00nxjm08d068i2ms",
         "text": "Merry Christmas 🎄 https://pbs.twimg.com/media/HaZCEWdXwAACs7A.jpg",
