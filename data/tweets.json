@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-26T07:50:00.892Z",
-  "total": 8466,
+  "last_updated": "2026-12-26T14:49:38.405Z",
+  "total": 8474,
   "by_date": {
     "2026-05-27": [
       {
@@ -58974,6 +58974,62 @@
       }
     ],
     "2026-12-26": [
+      {
+        "id": "cmy4bcwrv00kajq08e0kvtgyc",
+        "text": "I LOVE Grok integration with FSD v15.2!\n\nI said “Hey Grok, take Highway 90 instead of the Venice Blvd exit” and it instantly changed to the route that I prefer. https://video.twimg.com/amplify_video/2136674678639063040/vid/avc1/3840x2160/8pwHWk7ogeQNAJDU.mp4?tag=29",
+        "created_at": "2026-12-26T11:01:57.000Z",
+        "imported_at": "2026-12-26T11:05:52.364Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy49qpuh01jul6086jhi91hn",
+        "text": "Here's my first 18-minute drive on @Tesla FSD V15.2 tonight. I go over some new features, including parking spot selection, new Grok FSD navigation control, and more.\n\nV15.2 is a big upgrade. For the first time ever, your Tesla can now self-drive and navigate through voice only. You don't have to touch anything.",
+        "created_at": "2026-12-26T10:17:39.000Z",
+        "imported_at": "2026-12-26T10:20:37.336Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy484vup00y9l608ryut683f",
+        "text": "Ok wait nah Tesla COOKED with this. \n\nHere’s 3 minutes of “go there” abuse without a destination on FSD V15.2.\n\nWhen you have a destination set it shows bias toward destination, but when you don’t, you can see what they did here. \n\nAbsolutely incredible. https://video.twimg.com/amplify_video/2136678722123997184/vid/avc1/2688x1512/m0TesvFmCHuYVeKY.mp4?tag=29",
+        "created_at": "2026-12-26T09:33:58.000Z",
+        "imported_at": "2026-12-26T09:35:39.073Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy47ye8y00tfl608r61k5a7m",
+        "text": "Elon Musk: \"I used to be a huge fan of SNL, but… many, if not most of the SNL episodes are kind of a moral lecture on why we're bad human beings instead of comedy.\"\n\n\"So, and again, won't make fun of anything on the left, really. Like, you know, they'll beat up on Ted Cruz 17,000 times. You're like, okay, we get it.\" https://x.com/ElonClipsX/status/2079424933654827273/video/1",
+        "created_at": "2026-12-26T09:30:24.000Z",
+        "imported_at": "2026-12-26T09:30:36.311Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy47ye8y00tgl608qln98upk",
+        "text": "SpaceX is now using 91% of its rated rack power while training Grok’s massive 3.6 TRILLION parameter looped model\n\nElon Musk shared a chart revealing how significantly SpaceX has improved power utilization across its main training runs\n\nEach rack has a rated power capacity of 136 kW\n\nHere’s how median power usage has progressed:\n\n• Grok 1.6T — 91 kW (67%)\n• Grok 1.7T — 100 kW (74%)\n• Grok 1.8T — 117 kW (86%)\n• Grok 3.6T — 124 kW (91%)\n\nIn just two months, SpaceX reduced the gap between median power consumption and rated rack capacity by 73%\n\nThis comes as SpaceX trains its 3.6T looped model on 220,000 NVIDIA GB300 GPUs, a run Elon expects to take about 20 days\n\nSpaceX is building massive computing infrastructure while continuously optimizing how much of that infrastructure it actually puts to work",
+        "created_at": "2026-12-26T09:26:50.000Z",
+        "imported_at": "2026-12-26T09:30:36.311Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy47ye8y00thl6088aj19i0y",
+        "text": "Given that frontier labs will start taxing more heavily and gatekeeping their most frontier models, Elon doesn't have a choice but to have his own frontier internally in order to stay at the forefront of space exploration technologies and designs for robotics and cars.",
+        "created_at": "2026-12-26T09:25:44.000Z",
+        "imported_at": "2026-12-26T09:30:36.311Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy47rxjh00qwl608d74mfpq1",
+        "text": "You can now talk to your Tesla as if you had a professional chauffeur",
+        "created_at": "2026-12-26T09:21:14.000Z",
+        "imported_at": "2026-12-26T09:25:34.734Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy46iyge009sl6080yj5a93j",
+        "text": "With FSD v15.2 you can now say, “Hey Grok, turn right at the next light/exit” and it will change the navigation to do so. https://video.twimg.com/amplify_video/2136671535759085568/vid/avc1/3840x2160/pnFhbQipP4WDz6cS.mp4?tag=29",
+        "created_at": "2026-12-26T08:48:53.000Z",
+        "imported_at": "2026-12-26T08:50:36.393Z",
+        "kind": "original"
+      },
       {
         "id": "cmy3xyc8o0191kx08gupot3kk",
         "text": "translating elon's tweet into normal english:\n\n- \"3.6t looped (k=2)\" = a massive ai brain that runs thoughts through itself twice so it thinks deeper without needing twice the hardware\n- \"130t token horizon\" = the crazy amount of data it studies while training\n- \"c/c++ stack vs old jax\" = they threw out standard ai training software and rebuilt it from scratch to run 220,000 nvidia chips at once (old setup maxed out at 45,000)\n- \"~20 days vs 6+ months\" = what used to take half a year now takes 3 weeks\n\nthis is the exact same move google made before its breakout. if xai can train 18 giant models a year while rivals train 2 or 3, they won't stay behind for long",
