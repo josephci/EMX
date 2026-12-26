@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-25T21:36:12.864Z",
-  "total": 8445,
+  "last_updated": "2026-12-26T01:45:53.528Z",
+  "total": 8453,
   "by_date": {
     "2026-05-27": [
       {
@@ -58602,6 +58602,34 @@
     ],
     "2026-12-25": [
       {
+        "id": "cmy3nlopm0082jm08v66zetbr",
+        "text": "Lot of room for improvement here. This is with the smallest unit being BF16. \n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs. \n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.",
+        "created_at": "2026-12-25T23:58:17.000Z",
+        "imported_at": "2026-12-26T00:00:51.034Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3nlopm0083jm08amie7g64",
+        "text": "The Starlink software team solving flappy satellite links in orbit ended up unlocking the networking layer for a ~2.5e26 FLOP Grok training run on the ground.\n\nCross-company engineering compounding in real time.",
+        "created_at": "2026-12-25T23:58:11.000Z",
+        "imported_at": "2026-12-26T00:00:51.034Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3nlopm0084jm08abb0rd1h",
+        "text": "\"Elon v China\" visualized: https://video.twimg.com/amplify_video/2136361611933765632/vid/avc1/1080x1350/7cV8UcC7Dxbwj4DB.mp4?tag=29",
+        "created_at": "2026-12-25T23:57:22.000Z",
+        "imported_at": "2026-12-26T00:00:51.034Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3new9w002rjm08oi48wdda",
+        "text": "SpaceX team has significantly improved power usage of training compute for each successive training run https://pbs.twimg.com/media/HabEH3-XoAENTD0.jpg",
+        "created_at": "2026-12-25T23:51:05.000Z",
+        "imported_at": "2026-12-25T23:55:34.244Z",
+        "kind": "original"
+      },
+      {
         "id": "cmy3iexzp00z3l008j748fpig",
         "text": "Dylan Patel says all of @elonmusk's data centers use less water than 3 In-N-Outs\n\n“If done improperly, data centers can use a lot of water, but if done properly, they use very little water.”\n\n“All of Elon Musk’s data centers use less water than 3 In-N-Outs.”\n\n“I mean, you have to count the supply chain of cows, but, yes.”",
         "created_at": "2026-12-25T21:33:13.000Z",
@@ -58942,6 +58970,36 @@
         "text": "Defeated 1st boss in PoE2 by punching him in the butt 🤣 https://video.twimg.com/amplify_video/2136250528635998208/vid/avc1/2560x1600/C1xEXEGbaD-ZFc9g.mp4?tag=29",
         "created_at": "2026-12-25T00:02:18.000Z",
         "imported_at": "2026-12-25T00:05:42.435Z",
+        "kind": "original"
+      }
+    ],
+    "2026-12-26": [
+      {
+        "id": "cmy3onx0r00nxjm08d068i2ms",
+        "text": "Merry Christmas 🎄 https://pbs.twimg.com/media/HaZCEWdXwAACs7A.jpg",
+        "created_at": "2026-12-26T00:29:03.000Z",
+        "imported_at": "2026-12-26T00:30:34.731Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3ohgl600lejm08dcolot9w",
+        "text": "Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots",
+        "created_at": "2026-12-26T00:22:44.000Z",
+        "imported_at": "2026-12-26T00:25:33.498Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3obe5200k3jm08gn1dde5j",
+        "text": "Here is rockets by tonnage since the start of rocketry. Falcon’s rise was truly ascendant. https://video.twimg.com/amplify_video/2136563280399245312/vid/avc1/1080x1350/JLB9-Nm7C8UiAGzb.mp4?tag=29",
+        "created_at": "2026-12-26T00:19:59.000Z",
+        "imported_at": "2026-12-26T00:20:50.387Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy3nyjnq00bcjm08hiebsbsj",
+        "text": "🚀 Why does Starship suddenly lean right before Mechazilla catches it?\n\nIt's not losing control! 😮 That dramatic tilt is part of its maneuvering and braking sequence, helping Starship position itself precisely for the tower catch. 🤯🔥\n\nWhat looks like a crash is actually incredible flight control.🛰️\nCredit:whyplusorg",
+        "created_at": "2026-12-26T00:06:11.000Z",
+        "imported_at": "2026-12-26T00:10:51.012Z",
         "kind": "original"
       }
     ]
