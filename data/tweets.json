@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-26T22:52:38.405Z",
-  "total": 8487,
+  "last_updated": "2026-12-27T02:24:40.064Z",
+  "total": 8491,
   "by_date": {
     "2026-05-27": [
       {
@@ -59239,6 +59239,36 @@
         "created_at": "2026-12-26T00:06:11.000Z",
         "imported_at": "2026-12-26T00:10:51.012Z",
         "kind": "original"
+      }
+    ],
+    "2026-12-27": [
+      {
+        "id": "cmy581k8m015kl908ajrkmgaa",
+        "text": "As soon as possible, SpaceX will transfer 2 shares to every child in America whose account was claimed after the initial transfer happened last week",
+        "created_at": "2026-12-27T02:15:47.000Z",
+        "imported_at": "2026-12-27T02:20:50.228Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy562ib000hhl908fupi5de7",
+        "text": "For the first time ever, @Tesla FSD now parks in my garage in reverse with V15.2! \n\nI used to have disengage to reverse because I need it that way to charge.\n\nAwesome. https://video.twimg.com/amplify_video/2136915552555704320/vid/avc1/3544x2118/youI1Qne1Heyee5w.mp4?tag=29",
+        "created_at": "2026-12-27T01:24:07.000Z",
+        "imported_at": "2026-12-27T01:25:35.148Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy562ib000hil908ftruda60",
+        "text": "Getting somewhere is now as simple as asking",
+        "created_at": "2026-12-27T01:23:05.000Z",
+        "imported_at": "2026-12-27T01:25:35.148Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy55w3qb00fol9081u8k1dyk",
+        "text": "@adam_x_mentis @Scobleizer Good, we are trying to make sure that you see content proportionate to how interested you are in it, rather than how broadly popular it is",
+        "created_at": "2026-12-27T01:16:20.000Z",
+        "imported_at": "2026-12-27T01:20:36.316Z",
+        "kind": "reply"
       }
     ]
   },
