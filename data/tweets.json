@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-28T00:16:25.665Z",
-  "total": 8517,
+  "last_updated": "2026-12-28T06:59:57.172Z",
+  "total": 8526,
   "by_date": {
     "2026-05-27": [
       {
@@ -59451,6 +59451,71 @@
         "created_at": "2026-12-27T01:16:20.000Z",
         "imported_at": "2026-12-27T01:20:36.316Z",
         "kind": "reply"
+      }
+    ],
+    "2026-12-28": [
+      {
+        "id": "cmy6ustb0001qic07u2wjgok6",
+        "text": "Here are eleven: https://yann.ml",
+        "created_at": "2026-12-28T05:43:33.000Z",
+        "imported_at": "2026-12-28T05:45:39.411Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy6u9gad0141ky08a3gpin3n",
+        "text": "Souper Intelligence",
+        "created_at": "2026-12-28T05:28:52.000Z",
+        "imported_at": "2026-12-28T05:30:36.078Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy6two5n011nky082f4nqj3l",
+        "text": "No idea when this was filmed, I just know I've watched it like five times already 🤣 https://video.twimg.com/amplify_video/2137318709576282112/vid/avc1/1080x1920/grckFuMVp3TEhD_g.mp4?tag=29",
+        "created_at": "2026-12-28T05:18:04.000Z",
+        "imported_at": "2026-12-28T05:20:39.756Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy6tq55y00zcky08nqwg7vbz",
+        "text": "Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot",
+        "created_at": "2026-12-28T05:13:35.000Z",
+        "imported_at": "2026-12-28T05:15:35.207Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy6tk7wv00wlky08db3gwy9h",
+        "text": "@naval The speed of light guarantees a vast number of super intelligences",
+        "created_at": "2026-12-28T05:09:39.000Z",
+        "imported_at": "2026-12-28T05:10:58.829Z",
+        "kind": "reply"
+      },
+      {
+        "id": "cmy6ret6j00aiky08zjud4lu4",
+        "text": "Most people don’t have a clear picture of Starlink’s sheer scale and coverage vs. competitors.\n\nStarlink has 20x the bandwidth as every other rival constellation COMBINED.\n\nNot 20 percent more. 20 TIMES.\n\nBut that’s not even the crazy part.\n\nThe v3 Starlink satellites alone, which only started launching on the last 3 Starship test flights at half standard payload, have TWICE the total bandwidth as every other constellation combined.\n\n3 half-load test flights sent up 76 satellites that equal 200% the bandwidth as every other constellation COMBINED. \n\nFully operational Starship is going to be much more transformational than most people realize.",
+        "created_at": "2026-12-28T04:10:34.000Z",
+        "imported_at": "2026-12-28T04:10:47.223Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy6rerah009dky08ubsv9s8b",
+        "text": "grok",
+        "created_at": "2026-12-28T04:06:57.000Z",
+        "imported_at": "2026-12-28T04:10:44.775Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy6qvy3w002wky08jtm9itsn",
+        "text": "SpaceXSI has the mandate of heaven",
+        "created_at": "2026-12-28T03:55:22.000Z",
+        "imported_at": "2026-12-28T03:56:07.145Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy6l5knw00y9lc076jr396kq",
+        "text": "This imbecile is covered in my book Suicidal Empathy.",
+        "created_at": "2026-12-28T01:12:26.000Z",
+        "imported_at": "2026-12-28T01:15:38.584Z",
+        "kind": "original"
       }
     ]
   },
