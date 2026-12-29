@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-29T16:47:16.181Z",
-  "total": 8585,
+  "last_updated": "2026-12-29T22:27:09.705Z",
+  "total": 8586,
   "by_date": {
     "2026-05-27": [
       {
@@ -59659,6 +59659,13 @@
       }
     ],
     "2026-12-29": [
+      {
+        "id": "cmy8zyus700pll7088oyvpxd1",
+        "text": "We are hiring!\n\nIn my humble opinion, @SpaceXSI is the best place in the world if you’re a hardcore engineer and want to work on the cutting edge of SI development with the most dedicated team and the largest supercomputers 🚀\n\nAsk any questions in DM or here if you want to learn more 🙌",
+        "created_at": "2026-12-29T17:42:48.000Z",
+        "imported_at": "2026-12-29T17:45:51.692Z",
+        "kind": "original"
+      },
       {
         "id": "cmy8xn28v01dsjs08q1xd01a9",
         "text": "“We can ship faster than we can plan”\n\nEither speed up so you still plan faster than you ship or slow down shipping\n\nShipping without planning (aka without thinking much) is how you inevitably hurt your business\n\nLots of AI-native startups will find out soon. Some already are",
