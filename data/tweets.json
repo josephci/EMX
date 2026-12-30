@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-29T22:27:09.705Z",
-  "total": 8586,
+  "last_updated": "2026-12-30T02:52:42.554Z",
+  "total": 8590,
   "by_date": {
     "2026-05-27": [
       {
@@ -59660,6 +59660,20 @@
     ],
     "2026-12-29": [
       {
+        "id": "cmy9d6bbc00n6jj08u6rr6n92",
+        "text": "Important to have Internet &amp; GPS for the Moon civilization!",
+        "created_at": "2026-12-29T23:54:03.000Z",
+        "imported_at": "2026-12-29T23:55:34.728Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy9be2dz002zjj08czzyst96",
+        "text": "All the tweets are right: latest Tesla FSD is remarkable. Leaps and bounds (and smooth turns) better than it was a few years ago. The idea of migrating back to a car that doesn’t drive itself this way feels like the idea of switching to dialup or clambering back up into the trees.",
+        "created_at": "2026-12-29T23:05:02.000Z",
+        "imported_at": "2026-12-29T23:05:37.164Z",
+        "kind": "original"
+      },
+      {
         "id": "cmy8zyus700pll7088oyvpxd1",
         "text": "We are hiring!\n\nIn my humble opinion, @SpaceXSI is the best place in the world if you’re a hardcore engineer and want to work on the cutting edge of SI development with the most dedicated team and the largest supercomputers 🚀\n\nAsk any questions in DM or here if you want to learn more 🙌",
         "created_at": "2026-12-29T17:42:48.000Z",
@@ -59937,6 +59951,22 @@
         "text": "Before my Model Y L, I drove a diesel truck.\n\nI no longer needed the heavy towing, and FSD was the number one reason I bought the Tesla.\n\nSaturday it drove us to see family and parked in their driveway. The closest comparison I have is flying first class.",
         "created_at": "2026-12-29T00:02:19.000Z",
         "imported_at": "2026-12-29T00:05:49.031Z",
+        "kind": "original"
+      }
+    ],
+    "2026-12-30": [
+      {
+        "id": "cmy9h43pw0001jq08qv4fa66j",
+        "text": "Join us!",
+        "created_at": "2026-12-30T01:42:31.000Z",
+        "imported_at": "2026-12-30T01:45:50.032Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy9fuspg00mwl807q7xeexz4",
+        "text": "FSD made this owner cry 😭 \nJust saw the post on Reddit. It's beautiful, isn't it?\n\n@elonmusk @TeslaSI @aelluswamy @Tesla https://pbs.twimg.com/media/Haux58DWgAAlsSi.jpg",
+        "created_at": "2026-12-30T01:09:12.000Z",
+        "imported_at": "2026-12-30T01:10:36.234Z",
         "kind": "original"
       }
     ]
