@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-30T02:52:42.554Z",
-  "total": 8590,
+  "last_updated": "2026-12-30T10:30:38.466Z",
+  "total": 8595,
   "by_date": {
     "2026-05-27": [
       {
@@ -59955,6 +59955,41 @@
       }
     ],
     "2026-12-30": [
+      {
+        "id": "cmy9v7s4900ufl008yj9f23uz",
+        "text": "Internet chaos in Aspen, saved by Starlink.\n\n90% of Aspen uses Comcast/Xfinity for Internet, and yesterday afternoon, a fiber outage took down the town’s Internet and Verizon Wireless.\n\nRestaurants were scrambling as they couldn’t process reservations, payments, even background music. A friend who lives there uses Starlink for Internet backup and saved the night at his fav restaurant by grabbing his Starlink terminal and setting it up at the restaurant. \n\nNeedless to say, the restaurant owners are now ordering their own Starlink backup system.",
+        "created_at": "2026-12-30T08:15:41.000Z",
+        "imported_at": "2026-12-30T08:20:36.245Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy9uuzdu00pll00869x6k8wd",
+        "text": "SpaceXSI President Michael Nicolls on Starlink’s plans to connect the Moon and Mars:\n\n“Our ambition extends beyond Earth. Our goal again is to extend consciousness beyond this planet, and we want to go and connect the Moon and Mars.\n\nOn Starlink, we’re creating the technologies to connect the Moon with very high bandwidth connectivity systems, very high bandwidth lasers, and we will connect the Moon with a constellation, and then we will connect Mars, and we’ll form an interplanetary mesh of connectivity that is fundamentally driven by the same technologies we’re working on with Starlink.”",
+        "created_at": "2026-12-30T08:06:16.000Z",
+        "imported_at": "2026-12-30T08:10:39.138Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy9uojcd00nul0081z01gtjw",
+        "text": "Yeah, I obviously work with hundreds of PhDs every week. And, if the Internet hadn’t come along when it did, I might have completed grad studies at Stanford. Not that I think an institution giving you a piece of paper is what matters, but rather discovering something of use to the world certainly does. \n\nSpaceX and Tesla do an incredible amount of research. \n\nIf you added up all the research done in every aerospace academic lab on Earth, it would be less relevant to the future than the research SpaceX does. Starship now being the first ever fully recovered orbital rocket is the culmination of that work. \n\nWhat I do object to is any system that establishes a lords and peasants class structure, such as dividing companies into researchers and engineers. You should work on whatever the limiting factor is, which is sometimes a diverging exploration of novel ideas problem and sometimes (mostly) a converging make it actually work problem.",
+        "created_at": "2026-12-30T08:02:04.000Z",
+        "imported_at": "2026-12-30T08:05:38.414Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy9q1byl00apl408fvhsdygw",
+        "text": "Had Grok Bot call my dentist to book a cleaning. The receptionist's first question: \"Can she call herself?\"\n\nThey wouldn't book it over the phone, but they took my preferences and texted me a time, so all I had to do was confirm.\n\nThis is just the beginning of front desks figuring out their playbook for interacting with personal agents.\n\nAnd now I finally get to remove the \"call dentist\" task that's been sitting on my to do list for weeks.",
+        "created_at": "2026-12-30T05:51:49.000Z",
+        "imported_at": "2026-12-30T05:55:37.290Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmy9puvea0076l4082u99sz7f",
+        "text": "Grok Bot did our entire payroll yesterday. 90 employees and $220k. It did it all and gave our accounting manager a report to review. In its first pass, it made no mistakes. It saved her around 6 hours. Absolute game changer.",
+        "created_at": "2026-12-30T05:50:19.000Z",
+        "imported_at": "2026-12-30T05:50:35.885Z",
+        "kind": "original"
+      },
       {
         "id": "cmy9h43pw0001jq08qv4fa66j",
         "text": "Join us!",
