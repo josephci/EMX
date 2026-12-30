@@ -1,13 +1,13 @@
 {
-  "Elon Musk # tweets December 28 - December 30, 2026?": {
-    "settle": "2026-12-30T17:00:00Z",
-    "windowStart": "2026-12-28T17:00:00.000Z",
-    "bucket": "40-64",
-    "lo": 40,
-    "hi": 64,
-    "mid": 64,
-    "leadH": 6.5,
-    "locked": true,
-    "logged": "2026-12-30T10:30:39.000Z"
+  "Elon Musk # tweets December 31 - January 2, 2027?": {
+    "settle": "2027-01-02T17:00:00Z",
+    "windowStart": "2027-12-31T17:00:00.000Z",
+    "bucket": "115-139",
+    "lo": 115,
+    "hi": 139,
+    "mid": 139,
+    "leadH": 71,
+    "locked": false,
+    "logged": "2026-12-30T18:02:38.107Z"
   }
 }
