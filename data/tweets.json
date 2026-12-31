@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2026-12-30T23:29:23.230Z",
-  "total": 8631,
+  "last_updated": "2026-12-31T03:53:08.687Z",
+  "total": 8641,
   "by_date": {
     "2026-05-27": [
       {
@@ -60254,6 +60254,78 @@
         "text": "FSD made this owner cry 😭 \nJust saw the post on Reddit. It's beautiful, isn't it?\n\n@elonmusk @TeslaSI @aelluswamy @Tesla https://pbs.twimg.com/media/Haux58DWgAAlsSi.jpg",
         "created_at": "2026-12-30T01:09:12.000Z",
         "imported_at": "2026-12-30T01:10:36.234Z",
+        "kind": "original"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "id": "cmyb0ty7s001rid086qmwz6cs",
+        "text": "Cybercab is a gamechanger",
+        "created_at": "2026-12-31T03:43:03.000Z",
+        "imported_at": "2026-12-31T03:45:34.841Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyb0u02a002uid0855kh0ntn",
+        "text": "David Sachs says the @Tesla Cybercab was the best new tech in 2026:\n\n\"I think people are sleeping on the Cybercab. The product has reached a point where it's amazing now. They just did a rollout of it in Miami and people went nuts for it.\" https://video.twimg.com/amplify_video/2138366502243897344/vid/avc1/1920x1080/m6PzbgD3YEdKDn47.mp4?tag=29",
+        "created_at": "2026-12-31T03:42:36.000Z",
+        "imported_at": "2026-12-31T03:45:37.214Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyb0u02a002vid08euoio8t3",
+        "text": "grokbot over iMessage is goated https://pbs.twimg.com/media/Ha1MED8X0AA83QJ.jpg",
+        "created_at": "2026-12-31T03:40:50.000Z",
+        "imported_at": "2026-12-31T03:45:37.214Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyb0nl4u000kid08r2hfilhj",
+        "text": "I (and a few other members of our excellent team) were personally responsible for making sure our data was clean from other model traces during SFT. Our performance wasn’t affected. \n\n4.8 is an incredibly strong model despite, and perhaps because of, our independence from other labs.",
+        "created_at": "2026-12-31T03:39:48.000Z",
+        "imported_at": "2026-12-31T03:40:37.941Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyb0nl4u000lid08ntu58o1c",
+        "text": "Asher works for me. \n\nHe automated my business with Hermes and has made us all a nice living this year.\n\nAnd he made https://alignednews.com with GrokBot.\n\nHe knows how to make money with AI.",
+        "created_at": "2026-12-31T03:39:05.000Z",
+        "imported_at": "2026-12-31T03:40:37.941Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyb048cq0107l908vi38r0fz",
+        "text": "Most people still don’t realize that Grok @Bot can both save and earn you money. \n\nA friend of mine had Bot call him to cancel a gym membership to see what it was like and Bot was relentless 😂",
+        "created_at": "2026-12-31T03:22:43.000Z",
+        "imported_at": "2026-12-31T03:25:34.922Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyax9gyj004pl908eygce2gv",
+        "text": "Allow @Bot to become a customer of your website with a few lines of code.\n\nBots are legitimate, productive, profitable users of the internet. They already spend the equivalent of billions a year on online stores and SaaS, and it will soon be normal to design products to work well for them.\n\nPlease be loud if you run into any issues! The team and I are here to help.",
+        "created_at": "2026-12-31T02:05:08.000Z",
+        "imported_at": "2026-12-31T02:05:40.502Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyav4boh0057l0087crh8pgj",
+        "text": "@TheJusticeDept will hold accountable the \"academics\" and institutions that have defrauded the federal government and American people with bogus research funded by taxpayer grants. This is not just a matter of people lying to get ahead. It is a matter of institutional rot, stagnation, and fake science harming Americans.",
+        "created_at": "2026-12-31T01:02:19.000Z",
+        "imported_at": "2026-12-31T01:05:41.142Z",
+        "kind": "reply"
+      },
+      {
+        "id": "cmyav49p70044l00816c4s7pi",
+        "text": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. \n\nMakes sense to call it Grok 5. \n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.",
+        "created_at": "2026-12-31T01:01:31.000Z",
+        "imported_at": "2026-12-31T01:05:38.588Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyau825v01a0jz08tsrlfbmu",
+        "text": "Pedophilia is not a crime as per New York Times.\n\nYes, that’s a real headline. https://pbs.twimg.com/media/Ha0jZLuaoAA8Vuq.jpg",
+        "created_at": "2026-12-31T00:40:02.000Z",
+        "imported_at": "2026-12-31T00:40:35.827Z",
         "kind": "original"
       }
     ]
