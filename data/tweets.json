@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2027-01-01T16:32:12.893Z",
-  "total": 8776,
+  "last_updated": "2027-01-01T22:27:02.741Z",
+  "total": 8798,
   "by_date": {
     "2026-05-27": [
       {
@@ -60890,6 +60890,160 @@
       }
     ],
     "2027-01-01": [
+      {
+        "id": "cmydjxa2v00ujl208kjrhflbg",
+        "text": "Jfc Grok 5 is BY FAR the best model I’ve ever used to build games on @spawn.\n\nIt’s fucking ridiculously good.\n\nI can’t wait for you all to try it!!",
+        "created_at": "2027-01-01T22:11:11.000Z",
+        "imported_at": "2027-01-01T22:15:35.239Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydex6c300kkjw08a113hk03",
+        "text": "𝕏 finished 2026 with a record 563B daily user active seconds, up 55% from 2025! https://pbs.twimg.com/media/Ha-Q3BNXcAAwyFP.jpg",
+        "created_at": "2027-01-01T19:53:27.000Z",
+        "imported_at": "2027-01-01T19:55:32.308Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydekbca0089jw0821e0w4b8",
+        "text": "Neuralink",
+        "created_at": "2027-01-01T19:42:35.000Z",
+        "imported_at": "2027-01-01T19:45:32.266Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyddun1501tdjs08i7l2lmd8",
+        "text": "Toy Car Game made with Grok 5\n\nasked model to make me a first-person toy car ride through real family home and turn it into playable browser game\n\nafter about 2 hours of working, model came back with this and it cooked harder\n\nplay game: https://tests.jazii.dev/tests/grok-5-toy-car/ https://video.twimg.com/amplify_video/2138950043940065280/vid/avc1/1920x1080/2K5s3ndPD1Xq40OA.mp4?tag=29",
+        "created_at": "2027-01-01T19:20:23.000Z",
+        "imported_at": "2027-01-01T19:25:34.361Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyddo6vy01rnjs086nvrwo0t",
+        "text": "Big AI models burn too much power and lag too much to steer a robot live.\n\nThe real hard part: the robot’s cameras dump a flood of video. Every 50 milliseconds the system has to crush all that visual info down to the key meaning, then spit out precise control signals for a humanoid with dozens of joints moving at once.\n\nThat’s the tough bottleneck.",
+        "created_at": "2027-01-01T19:17:18.000Z",
+        "imported_at": "2027-01-01T19:20:33.502Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyddbno201fhjs082tvc2ydh",
+        "text": "Critics said Elon’s targets were fantasy\n\n&gt;Model Y outsold every car on Earth\n&gt;Tesla banked $721 million\n&gt;SpaceX casually launched 61 Falcons in a year\n\nOnly the beginning. https://pbs.twimg.com/media/Ha99O_bWAAAnary.jpg",
+        "created_at": "2027-01-01T19:08:47.000Z",
+        "imported_at": "2027-01-01T19:10:48.713Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyddbno201fijs08j0oemocb",
+        "text": "American education gave up on its boys, all the way to the top\n\nIn 1970 men earned most of the degrees at every level\n\nNow women do, at every level\n\nMen went from 90% of the doctorates to 41%, law and medicine included",
+        "created_at": "2027-01-01T19:06:17.000Z",
+        "imported_at": "2027-01-01T19:10:48.713Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydcygjj01cljs088olcls2g",
+        "text": "Excited to bring you Grok 5 🚀\n\nIt's the first model on our new C++ stack. 1.8T looped, trained in 11 days on 220k GPUs. \n\n- Terminal-Bench: 25.3% → 67.7%\n- FrontierSWE: 29.5% → 71.9%\n- GDPx: 4% → 30%\n- AA Index: 34 → 60\n- AA-Briefcase: 1628 → 1822 (#1)\n\nstill priced at $2/$6. lmk your thoughts!",
+        "created_at": "2027-01-01T19:00:14.000Z",
+        "imported_at": "2027-01-01T19:00:32.960Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydcs1n301avjs0866auqzho",
+        "text": "Grok 5 found a 214x runtime win in FTLC in 16 minutes!\n\nThe compiler was building `std::move(s) + x` in a way that forced a full copy after every append. A small fix reuses the buffer.",
+        "created_at": "2027-01-01T18:54:58.000Z",
+        "imported_at": "2027-01-01T18:55:33.711Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydcs1n301awjs08qvevdylu",
+        "text": "First impressions with grok 5\n\nwow. It is the best model to talk to about my business. It's so fun to strategize with. It's so smart, and so concise (and not too concise, like previous grok models).\n\nIt also has a different taste than the other models with video editing. It takes more risks that the other models wouldn't.\n\nVery very good model, grok build also feels really good, although will be hard to switch over fully and not just use t3.\n\nVideo incoming",
+        "created_at": "2027-01-01T18:54:29.000Z",
+        "imported_at": "2027-01-01T18:55:33.711Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydcs1n301axjs08glbhhbla",
+        "text": "Grok 5 is built to seek the truth, and it beats models from OpenAI, Anthropic, Google, DeepSeek, Amazon, Mistral and Moonshot AI on Artificial Analysis’ Transparency Index, with an impressive score of 98/100.\n\nTruthful. Honest. Transparent. That’s Grok 5. https://pbs.twimg.com/media/Ha-CQ0ZbEAATSz7.jpg",
+        "created_at": "2027-01-01T18:53:32.000Z",
+        "imported_at": "2027-01-01T18:55:33.711Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydc2c7o00wnjs08m5c0mdmf",
+        "text": "Grok 5 is insane. In just a couple hours, it made this incredible cyberpunk game.\nIt created everything from scratch, from the 3D elements to the lively city and the music.\n\nIt's definitely the best model we have for physics. https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/1920x1080/dHEq9hJsHi155q74.mp4?tag=29",
+        "created_at": "2027-01-01T18:34:02.000Z",
+        "imported_at": "2027-01-01T18:35:34.356Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydc2a9300vljs08f6mxi6j9",
+        "text": "Graphics from first principles",
+        "created_at": "2027-01-01T18:33:25.000Z",
+        "imported_at": "2027-01-01T18:35:31.815Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydbw7ax00pfjs08tmhceonk",
+        "text": "All super intelligence companies are experiencing the same curve",
+        "created_at": "2027-01-01T18:29:17.000Z",
+        "imported_at": "2027-01-01T18:30:48.049Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydb66ti00bwjs081m202d66",
+        "text": "Travis Kalanick says he uses Tesla’s Cybercab almost every day: \"It's beautiful. Love it.\"\n\nTRAVIS: \"I have deep respect for what’s going on on the Cybercab side. I use Cybercab, I don’t know, maybe not every day, but almost every day.\"\n\n\"It’s great. It’s a great application.\"\n\n\"They did this thing with a sensor-light, compute-light, but wisdom-heavy sort of solution.\"\n\n\"It’s beautiful. Love it.\"\n\n\"But yeah, are they the only game in town? No, they’re not the only game in town. Will they be the only game in town? Probably not.\"\n\n\"Will we happily let other folks use our autonomy if we have it up and running? Sure. But we’re sort of focused on the industrial side. That’s our main jam.\"",
+        "created_at": "2027-01-01T18:10:05.000Z",
+        "imported_at": "2027-01-01T18:10:34.375Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydatbbb0090js08ydafovbw",
+        "text": "A slave is merely a person whose taxation rate has risen to 100% and whose private property has dropped to 0%.",
+        "created_at": "2027-01-01T17:58:12.000Z",
+        "imported_at": "2027-01-01T18:00:33.672Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydagfy7001qjs08431dp5gf",
+        "text": "I asked @bot to make a rise of Rome video. https://video.twimg.com/amplify_video/2139043385134448640/vid/avc1/1080x1920/0O4UCidnh28n2sSa.mp4?tag=29",
+        "created_at": "2027-01-01T17:48:24.000Z",
+        "imported_at": "2027-01-01T17:50:33.152Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyd7yhde00hiic08rooaqc7g",
+        "text": "This is the way",
+        "created_at": "2027-01-01T16:36:22.000Z",
+        "imported_at": "2027-01-01T16:40:35.951Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyd7yj9q00ikic08z1dndzel",
+        "text": "Grok 5 is #1 on Abundant's SWE-Marathon v1.2! Congrats to @SpaceXSI! 🚀",
+        "created_at": "2027-01-01T16:36:03.000Z",
+        "imported_at": "2027-01-01T16:40:38.402Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyd7yhde00hjic08i0mvzbff",
+        "text": "Grok 5",
+        "created_at": "2027-01-01T16:35:46.000Z",
+        "imported_at": "2027-01-01T16:40:35.951Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyd7s4ip00ahic08wvi725i4",
+        "text": "Far more beautiful and complex audio coming soon",
+        "created_at": "2027-01-01T16:33:39.000Z",
+        "imported_at": "2027-01-01T16:35:39.350Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmyd7s6aj00bjic08ib0ofgkl",
+        "text": "Did anybody notice how the mainstream fact checking industry seems to have largely disappeared and is now irrelevant.",
+        "created_at": "2027-01-01T16:30:45.000Z",
+        "imported_at": "2027-01-01T16:35:41.649Z",
+        "kind": "original"
+      },
       {
         "id": "cmyd7loc7009aic08adoptf89",
         "text": "NEWS: Grok 5 takes the top spot on the FrontierRSI v1.2 Kernels leaderboard with a score of 107.56 out of 150.\n\nClaude Opus 5.6 ranks second with 89.45.\nGemini 4 Neon follows with 71.80.\nGPT-6.3 Astra scores 71.48.\n\nGrok 5 leads the benchmark by a significant margin, showcasing strong performance in AI kernel development.",

@@ -2,12 +2,12 @@
   "Elon Musk # tweets December 31 - January 2, 2027?": {
     "settle": "2027-01-02T17:00:00Z",
     "windowStart": "2027-12-31T17:00:00.000Z",
-    "bucket": "65-89",
-    "lo": 65,
-    "hi": 89,
-    "mid": 67,
-    "leadH": 24.5,
+    "bucket": "<40",
+    "lo": 0,
+    "hi": 39,
+    "mid": 39,
+    "leadH": 18.5,
     "locked": false,
-    "logged": "2027-01-01T16:32:13.585Z"
+    "logged": "2027-01-01T22:27:03.288Z"
   }
 }
