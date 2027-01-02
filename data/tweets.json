@@ -1,7 +1,7 @@
 {
   "username": "elonmusk",
-  "last_updated": "2027-01-01T22:27:02.741Z",
-  "total": 8798,
+  "last_updated": "2027-01-02T02:47:55.630Z",
+  "total": 8823,
   "by_date": {
     "2026-05-27": [
       {
@@ -60891,6 +60891,125 @@
     ],
     "2027-01-01": [
       {
+        "id": "cmydnbgtr00m3jv07gm65ptdd",
+        "text": "I got early access to Grok 5 and asked it to turn Minard's map of Napoleon's march (the best infographic ever created according to Edward Tufte) into a cinematic 3D experience.\n\n🤯 https://video.twimg.com/amplify_video/2139121566520860673/vid/avc1/1280x720/eoXaH1wFWP1zM_iq.mp4?tag=29",
+        "created_at": "2027-01-01T23:49:35.000Z",
+        "imported_at": "2027-01-01T23:50:36.014Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydmf9j6000kjv07l9ul2ud8",
+        "text": "I know it sounds too good to be true, but everything you read about Grok 5 is true. It is really that good, from coding to writing and virtually anything in between.",
+        "created_at": "2027-01-01T23:22:54.000Z",
+        "imported_at": "2027-01-01T23:25:33.570Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydm8u0y027rl2080b4ezoym",
+        "text": "Grok 5 just found a bunch of dumb mistakes Opus 5.6 made recently. I had no idea just how much stupid shit Opus was doing.\n\nNever had a model this good at understanding intent and recognizing gaps in how other models drifted from it.",
+        "created_at": "2027-01-01T23:20:23.000Z",
+        "imported_at": "2027-01-01T23:20:33.538Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydm2fhu0210l208qw638ysp",
+        "text": "On clean, uncontaminated benchmarks, Grok 5 just debuted at #1 by the widest margin we've recorded.\n\nBenchAudit True Index (audited, clean evals only):\n\n- Overall: 77.9 vs. Opus 5.6 at 73.9 (+4 lead)\n- Long-Horizon: 76.3 vs. Opus 5.6 at 73.8 (+2.5 lead)\n- Domains leads vs. Opus 5.6: Programming & Cyber at 83.5 (+8.2), Science & Medical at 80.5 (+4.5) and Legal at 73.3 (+1.5)\n\nHuge turnaround from Grok 4.7 by @elonmusk and @SpaceXSI \n\nStill early, expect movement as more independent evals land. TrueIndex v2 is coming soon with stricter coverage rules and updated weighting/scoring formula.",
+        "created_at": "2027-01-01T23:14:09.000Z",
+        "imported_at": "2027-01-01T23:15:34.771Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydlvyqq01ucl208lf257mzs",
+        "text": "𝕏 recorded more screen time in a single day than The New York Times recorded in three months during 2026",
+        "created_at": "2027-01-01T23:09:41.000Z",
+        "imported_at": "2027-01-01T23:10:33.123Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydlvyqq01udl208zmozu0yw",
+        "text": "Grok 5 self-played for 9 hours… then made the game multiplayer overnight.\n\nNew dungeons and challenges just dropped. Come try it, it’s genuinely fun.\n\nhttps://sanctuary-fan-arpg.vercel.app/ https://video.twimg.com/amplify_video/2139112530198900736/vid/avc1/1920x1080/b0mtuTc0eHA7oON0.mp4?tag=29",
+        "created_at": "2027-01-01T23:09:17.000Z",
+        "imported_at": "2027-01-01T23:10:33.123Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydlpkao01sml208l3wmjznx",
+        "text": "Everyone admires SpaceX at scale today. Fewer people remember that Falcon 1 failed three straight launches from 2006 to 2008 before Flight 4 finally reached orbit on September 28, 2008. Moral of the story: never give up, even if you're being laughed at.",
+        "created_at": "2027-01-01T23:05:24.000Z",
+        "imported_at": "2027-01-01T23:05:34.464Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydlpkao01snl208ai8426ow",
+        "text": "Guys, I’m starting to think Elon might be a fucking genius\n\nI convinced my best friend, someone I worked w at Apple, over the break to go lease a Tesla model Y. He’s a super distracted driver and extremely busy, so he’s always on his phone while behind the steering wheel\n\nWe went to the dealership together for a test drive, and he leased the car the same day last week. Yesterday he took delivery. Prior to receiving delivery, he was planning on spending $60,000 to go buy his dream pickup truck and reward himself for many years of grueling effort at Apple. I told him to wait a month or two because I had a suspicion that he wouldn’t want the truck after he started experiencing FSD, just based on the videos and content that I had seen\n\nJust now he calls me and is basically shouting at me to go to the dealership immediately and lease a model Y because it’s so life changing. It truly is like a scales falling from the eyes moment, the only thing he’s telling me is that he wishes he would’ve done this sooner. He says that it’s the best $800 a month that he’s spending in his life today and that he’s going to get Teslas for his entire family, including his kids, when they’re ready to drive.\n\nThen we started talking about SpaceX and Starlink and Starlink + Tesla, basically having perfect Wi-Fi no matter where you are as long as there’s clear view to the sky. I frequently go to Stinson Beach in the Bay area where there is horrendous cell service, but plenty of open sky, so I can go now and enjoy having full connectivity no matter where I am\n\nHe’s now looking into jobs at Tesla and SpaceX because he’s adamant that these companies are changing the world and changing people’s lives\n\nI’d say that’s pretty insane product market fit, and honestly makes me hopeful for technology and humanity, that as my parents age they will still be mobile, and have connectivity no matter where they are\n\nHeading to the dealership today",
+        "created_at": "2027-01-01T23:03:32.000Z",
+        "imported_at": "2027-01-01T23:05:34.464Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydlpkao01sol208gs4lqaee",
+        "text": "Neon vs Grok 5 here https://pbs.twimg.com/media/Ha-aliqW4AEDjgx.jpg",
+        "created_at": "2027-01-01T23:02:34.000Z",
+        "imported_at": "2027-01-01T23:05:34.464Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydlpijh01rkl208zvuts574",
+        "text": "Good advice re Grok 5",
+        "created_at": "2027-01-01T23:01:44.000Z",
+        "imported_at": "2027-01-01T23:05:32.190Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydlpkao01spl208nthle6q9",
+        "text": "https://pbs.twimg.com/media/Ha-TcnzX0AA0n_f.jpg",
+        "created_at": "2027-01-01T23:01:02.000Z",
+        "imported_at": "2027-01-01T23:05:34.464Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydlj46901qdl208rwpn3dhm",
+        "text": "Christmas travel: busier stalls with fewer waiters https://pbs.twimg.com/media/Ha-TmvPXYAAAWjz.jpg",
+        "created_at": "2027-01-01T22:55:36.000Z",
+        "imported_at": "2027-01-01T23:00:33.633Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydlcpm301jwl208mt81d5mg",
+        "text": "elon musk just launched grok 5\n\nhere's why marketers and builders love it:\n> it ranked number one on agentic work, according to Artificial Analysis\n> it's 80% less expensive than the previous grok model\n> builders all across X are already going viral creating cool stuff with it\n\none guy built a flying plane 3d model that looked very real\nanother guy built a whole game overnight with grok 5\n\nthis is just the beginning for grok\n\nelon musk says grok 5 has a clear path to becoming the number one model\n\ni'm placing my bet on grok to become my coding agent for next year\n\nbuilds: @tetsuoai @ashen_one\ncharts: @ArtificialAnlys\n\nwhich one blew your mind more?",
+        "created_at": "2027-01-01T22:54:29.000Z",
+        "imported_at": "2027-01-01T22:55:34.827Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydkztb301fyl2087n8aoxc1",
+        "text": "Great work by the Tesla Supercharger team!",
+        "created_at": "2027-01-01T22:45:02.000Z",
+        "imported_at": "2027-01-01T22:45:33.088Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydkzv1t01h0l208yadw130d",
+        "text": "Grok 5 is shockingly good.\n\nAstra 6.3 has been struggling to break through to the next-level physics I want in Aftershock II.\n\nGrok 5 has been running for ~12hrs and it’s made more progress than Astra 6.3 did in weeks!\n\nI’m floored.",
+        "created_at": "2027-01-01T22:44:13.000Z",
+        "imported_at": "2027-01-01T22:45:35.289Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydkzv1t01h1l208s803ig4r",
+        "text": "I am frankly giddy to start 2027 off with @anabology discussing how he created Claudia; what it was like when @elonmusk shared his slopcore; and why slopcore is the soundtrack to both the future and the present\n\none hour away!!\nhttps://youtu.be/f8IOp65HY8g https://pbs.twimg.com/media/Ha0NFRdXwAAWZGM.jpg",
+        "created_at": "2027-01-01T22:41:27.000Z",
+        "imported_at": "2027-01-01T22:45:35.289Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydkn7vo013ul208wj1lv77u",
+        "text": "Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical feedback! Bug fixes are landing many times per day. \n\nImprovements are in work across the board. Better game graphics and sound landing later this week.",
+        "created_at": "2027-01-01T22:31:37.000Z",
+        "imported_at": "2027-01-01T22:35:45.442Z",
+        "kind": "original"
+      },
+      {
         "id": "cmydjxa2v00ujl208kjrhflbg",
         "text": "Jfc Grok 5 is BY FAR the best model I’ve ever used to build games on @spawn.\n\nIt’s fucking ridiculously good.\n\nI can’t wait for you all to try it!!",
         "created_at": "2027-01-01T22:11:11.000Z",
@@ -61427,6 +61546,64 @@
         "text": "The crazy thing is that Grok 5 is actually *smaller* than 4.7 https://pbs.twimg.com/media/Ha57qx7WUAAaWnC.jpg",
         "created_at": "2027-01-01T00:09:46.000Z",
         "imported_at": "2027-01-01T00:10:38.841Z",
+        "kind": "original"
+      }
+    ],
+    "2027-01-02": [
+      {
+        "id": "cmydsohtr00v5js08se5s9x2j",
+        "text": "I had Grok 5 turn my bush plane simulator into a first-person surfing game, using the same engine.\n\nIt's a custom WebGPU engine Grok 5 wrote from scratch in plain JavaScript and WGSL, with zero runtime dependencies. The renderer, sky, and lighting carried over. The wave is all new.\n\nA 4.4 m barrel built from 128 precomputed cross-sections swept along the crest\nThe renderer and the 120 Hz board physics read the same wave shape\nFour layers of FFT chop, with light scattering through the curl\nRaymarched volumetric whitewater with up to 390,000 GPU particles for spray and mist\nAll the sound is synthesized in code, including the muffled roar inside the barrel\n\nEverything in this scene is generated by code. It runs in Chrome at around 200 fps on an RTX 5090.\n\nI'm going to put all of these on a web-page for people to try. Including the source-code for the game engine it cooked.",
+        "created_at": "2027-01-02T02:16:27.000Z",
+        "imported_at": "2027-01-02T02:20:41.910Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydryohx00l4js086ljwo1kp",
+        "text": "Another Grok 5 test: turn an architectural sketch into a full 3D render (and video).\n\nIt can simulate the scene from many different angles / times of day + make swapping materials easy. All rendered in code!\n\nMay become the default way architects show their designs to clients... https://video.twimg.com/amplify_video/2139175441898647552/vid/avc1/1080x1920/VbFNCh5ehVtpxWcl.mp4?tag=29",
+        "created_at": "2027-01-02T01:58:28.000Z",
+        "imported_at": "2027-01-02T02:00:37.498Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydrymcv00k2js08r5j3wo5a",
+        "text": "Grok 5",
+        "created_at": "2027-01-02T01:58:13.000Z",
+        "imported_at": "2027-01-02T02:00:34.735Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydqpnkx02c5jv072i5nmgin",
+        "text": "Cuban Americans celebrating got called cattle for not putting their ethnicity ahead of their country.\n“The only thing and the main issue that all other issues in leftism serve at a core is racial identity politics.” https://video.twimg.com/amplify_video/2137700716579782656/vid/avc1/1280x720/7eHLDofcW81HXKHb.mp4?tag=29",
+        "created_at": "2027-01-02T01:24:12.000Z",
+        "imported_at": "2027-01-02T01:25:36.796Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydqjn6z02aejv07jw85ri8h",
+        "text": "Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying them.\n\nYou’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products. Two limits will stay:\n\n- No distilling or extracting our models.\n- The restriction to not use our service to develop competing products still applies to Grok Bot and to third-party models in Grok Build. Those can involve other providers’ models, and we have to honor those companies' terms.\n\nWe’ll share when the updated terms are live.",
+        "created_at": "2027-01-02T01:17:20.000Z",
+        "imported_at": "2027-01-02T01:20:56.361Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydptlwt01r9jv07tiyyk4tm",
+        "text": "Elon Musk built a rocket empire by landing and reusing boosters worth tens of millions of dollars, yet he still agreed to film a sitcom cameo joking that he stole the formula from a 10-year-old kid's notebook. Television creator Chuck Lorre says when he pitched that gag for Young Sheldon, Musk did not hesitate and treated the set like a playground.\n\nIn the video below he tells Graham Bensinger on In Depth with Graham Bensinger what stood out when Musk appeared on The Big Bang Theory and Young Sheldon. \"He had a tremendous sense of humor about himself,\" Lorre says, adding that \"he was just like a kid coming to play. You know, he was having a great time.\"\n\nLorre walks through the Young Sheldon plot behind the cameo. In the episode, \"Sheldon, a ten year old, had figured out the math as to how to land a rocket booster without dropping it into the ocean. And no one would listen to him because he's ten.\" Lorre says he reached out to Musk and pitched the closing scene: \"We come up on you in your office and you have Sheldon's notebook with all the math in it that he was trying to get someone to listen to him 20 years earlier and no one would listen to him. And you've got it and you clearly, you stole it from him and somebody's coming into your office and you put the notebook in the drawer and, oh, come on in.\"\n\nLorre points out how rare it was for Musk to play along while building SpaceX. \"The $80 million apiece, these rocket boosters, land them and reuse them. And he did a Young Sheldon episode in which the point of the scene was, I stole this idea from Sheldon Cooper, which tells me a lot about the man. He was willing to make fun of himself, you know.\"\n\nThe real-world economics behind that joke show what was at stake. SpaceX's partially reusable Falcon 9 cut orbital launch costs by roughly 83 percent compared to the Space Shuttle's $54,000 per kilogram, dropping costs to around $3,000 per kilogram and making booster recovery the backbone of commercial spaceflight.\n\nThe sitcom side of that mindset comes next in the video. Lorre compares Musk's cameo to Charlie Sheen lampooning his own image, saying, \"Charlie playing a degenerate gambler called Charlie Sheen speaks volumes about how he's willing to make fun of himself. And Elon was very much that way.\"\n\nI think both things can be true at once: a founder protecting an $80 million engineering breakthrough has reason to guard his image, yet being secure enough to play the punchline on prime-time TV is often the smartest PR move of all.\n\nHearing Lorre revisit that story in December 2026 recalls a lighter era when Musk could slip into a network sitcom and laugh at his greatest technical triumph.\n\nSpaceX and TV fans, did that Young Sheldon cameo make you respect Elon Musk more, or is it hard to picture him doing a gag like that today?",
+        "created_at": "2027-01-02T00:55:45.000Z",
+        "imported_at": "2027-01-02T01:00:41.646Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydpn0ku01pjjv070j1dvbax",
+        "text": "House cleaning!\n\nGrokBot now can unfollow accounts that are no longer active.\n\nThis is huge, since GrokBot now can manage your social graph. https://pbs.twimg.com/media/Ha_RqY6b0AABkiZ.jpg",
+        "created_at": "2027-01-02T00:52:22.000Z",
+        "imported_at": "2027-01-02T00:55:34.062Z",
+        "kind": "original"
+      },
+      {
+        "id": "cmydp3qhf01c5jv07cf9971u2",
+        "text": "Grok 5 is not only a frontier model but also faster than flash models.\n\nHere's Grok 5 time per task and it's beating freaking Luna and Helium which is a really fast model already.\n\nFrontier Intelligence and flash speed 🔥 https://pbs.twimg.com/media/Ha7Ng76XoAAKwc1.jpg",
+        "created_at": "2027-01-02T00:35:37.000Z",
+        "imported_at": "2027-01-02T00:40:34.516Z",
         "kind": "original"
       }
     ]
